@@ -20,7 +20,7 @@ This entity hosts the tarballs and metadata files that form the heart of the man
 
 The purpose of the managed system is to produce installers for multiple operating systems. CircleCI hosts virtual machines for a number of OS.
 
-**[[3. travis|Travis]]**
+**[[3. Travis CI|Travis]]**
 
 Hosts a virtual machine for the creation of installers for the Raspbian ARMHF system.
 
