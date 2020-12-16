@@ -1,4 +1,4 @@
-====== Cloudsmith ======
+### Cloudsmith
 
 ![1.cloudsmith.jpg](https://github.com/Rasbats/managed/blob/main/images/1cloudsmith.jpg)
 
