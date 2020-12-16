@@ -12,23 +12,23 @@ The following free opensource accounts/services are required:
 
 Use the links below to see how these services are set up. Probably best to proceed in this order to avoid retracing steps.
 
-**[[cloudsmith|1. Cloudsmith]]**
+**[[cloudsmith|Cloudsmith]]**
 
 This entity hosts the tarballs and metadata files that form the heart of the managed plugin system.
 
-**[[circleci|2. CircleCI]]**
+**[[circleci|CircleCI]]**
 
 The purpose of the managed system is to produce installers for multiple operating systems. CircleCI hosts virtual machines for a number of OS.
 
-**[[travis|3. Travis]]**
+**[[travis|Travis]]**
 
 Hosts a virtual machine for the creation of installers for the Raspbian ARMHF system.
 
-**[[appveyor|4. Appveyor]]**
+**[[appveyor|Appveyor]]**
 
 A virtual machine for making Windows OS installers.
 
-**[[github|5. GitHub]]**
+**[[github|GitHub]]**
 
 For this guide the plugin [[https://github.com/Rasbats/TideFinder_pi|TideFinder_pi]] will be used. Some changes to the settings for the repository on GitHub are needed.
 
