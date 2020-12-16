@@ -32,7 +32,7 @@ A virtual machine for making Windows OS installers.
 
 For this guide the plugin [[TideFinder_pi|https://github.com/Rasbats/TideFinder_pi]] will be used. Some changes to the settings for the repository on GitHub are needed.
 
-**[[Plugin Adaptation|adapt]]**
+**[[Plugin Adaptation|codechange]]**
 
 Go to this section for a description of the additional files needed to enable the plugin to be compiled and hosted by the cloud services. Also the changes to CMakeLists.txt for the plugin and the changes to the source code.
 
