@@ -7,3 +7,7 @@ Before making any changes to the master branch make another branch. This will ac
 Two Rasbats GitHub repos are involved in the managed build.
 * TideFinder_pi
 * plugins
+
+## TideFinder_pi
+
+The changes to the plugin files have been [[shown here|CodeChange]].
