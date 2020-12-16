@@ -16,7 +16,14 @@ The changes to the plugin files have been [[shown here|CodeChange]]. They are pu
 
 This GitHub repo is a fork of opencpn/plugins: [https://github.com/opencpn/plugins](https://github.com/opencpn/plugins)
 
-[[Making a deploy key to allow Cloud Services to update the 'auto' branch|Cloud-Service-Changes#providing-the-link-with-your-opencpnplugins-clone]]
+## Providing the link with your opencpn/plugins fork
+
+ Run the script *ci/new-credentials* in your plugin repo. Script will ask for the ssh url to your plugins repo and a secret password.
+![1.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
+
+*  Dont forget the password...
+*  Register the new public key (displayed by new-credentials) as a deployment key with write permissions on your github plugins repo (in Settings | Deploy keys)
+*   Script will create an encrypted private + a public key in the *ci* directory. Commit and push these:
 
 ## pull request from plugins
 
