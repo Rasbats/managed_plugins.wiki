@@ -24,5 +24,5 @@ Sign up with GitHub at this page: [[http://circleci.com/signup/|http://circleci.
 
 ![6.circleci.jpg](https://github.com/Rasbats/managed/blob/main/images/6.circleci.jpg)
 
-[[alternative|Return to the other cloud builders]]
+[[Return to the other cloud builders|alternative]]
 
