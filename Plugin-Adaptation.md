@@ -47,11 +47,11 @@ Files to edit##
 
 It may be easiest to use two text editor windows, one showing the TideFinder file with the other showing ShipDriver.
 
-## README.md 
+# README.md 
 
 Change the building instructions and make other edits as necessary.
 
-## CMakeLists.txt
+# CMakeLists.txt
 
 A draft copy using ShipMaker CMakeLists.txt can be used as a template for the new file. Edit the draft copy and substitute TideFinder for ShipDriver. Then delete the original TideFinder file and rename the draft copy CMakeLists.txt.
 
@@ -59,15 +59,15 @@ A draft copy using ShipMaker CMakeLists.txt can be used as a template for the ne
 
 Remove 'src/ocpn_plugin.h' from the source files.
 
-## TideFinder-plugin.xml.in
+# TideFinder-plugin.xml.in
 
 Edit this file using the ShipDriver file as a guide.
 
-## org.opencpn.OpenCPN.Plugin.TideFinder.yaml
+# org.opencpn.OpenCPN.Plugin.TideFinder.yaml
 
 This file is found in the 'flatpak' directory. Just 3 name substitutions.
 
-## appveyor.yml
+# appveyor.yml
 
 Just one substitution.
 
