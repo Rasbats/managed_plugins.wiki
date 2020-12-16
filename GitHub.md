@@ -16,7 +16,7 @@ The changes to the plugin files have been [[shown here|CodeChange]]. They are pu
 
 This GitHub repo is a fork of opencpn/plugins: [https://github.com/opencpn/plugins](https://github.com/opencpn/plugins)
 
-## Providing the link with your opencpn/plugins fork
+## Providing the link to your opencpn/plugins fork
 
  Run the script *ci/new-credentials* in your plugin repo. Script will ask for the ssh url to your plugins repo and a secret password.
 ![1.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
