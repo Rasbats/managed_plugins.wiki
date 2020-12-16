@@ -32,7 +32,7 @@ Create an 'auto' branch. This branch will receive the plugin metadata files made
 
 ## pull request from plugins
 
-The builds will make commits in the auto branch, one for each build. To make
+The builds will make commits in your plugins auto branch, one for each build. To make
 a PR from these do something like:
 
     * $ git checkout auto
