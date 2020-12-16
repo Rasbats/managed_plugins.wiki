@@ -36,3 +36,8 @@ For this guide the plugin [[TideFinder_pi|https://github.com/Rasbats/TideFinder_
 
 Go to this section for a description of the additional files needed to enable the plugin to be compiled and hosted by the cloud services. Also the changes to CMakeLists.txt for the plugin and the changes to the source code.
 
+**[[Cloud Service Changes|Cloud Service Changes]]**
+
+Go to this section for a description of the additional files needed to enable the plugin to be compiled and hosted by the cloud services. Also the changes to CMakeLists.txt for the plugin and the changes to the source code.
+
+
