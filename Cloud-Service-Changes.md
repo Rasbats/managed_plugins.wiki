@@ -1,6 +1,14 @@
-Now that the changes have been made to the plugin files and a backup made the GitHub repo are updated with the file changes.
+Now that the changes have been made to the plugin files and a backup made the GitHub repo is updated with the file changes.
  
 ### GitHub
+
+The alternative workflow simplifies the process of updating the plugin metadata files in [OpenCPN/plugins](https://github.com/opencpn/plugins).
+At the same time as installers for the TideFinder plugin are made the metadata file is copied to the auto branch of your fork of OpenCPN/plugins.
+
+After the build the changes made in your plugins clone/auto branch can be pushed to the plugins clone/master branch ready for a pull request to OpenCPN/plugins.
+
+## Providing the link with your OpenCPN/plugins clone
+
  Run the script *ci/new-credentials* in your plugin repo. Script will ask for your ssh url to your plugins repo and a secret password.
 *  Dont forget the password...
 *  Register the new public key (displayed by new-credentials) as a deployment key with write permissions on your github plugins repo (in Settings | Deploy keys)
