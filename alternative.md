@@ -32,7 +32,7 @@ A virtual machine for making Windows OS installers.
 
 For this guide the plugin [[https://github.com/Rasbats/TideFinder_pi|TideFinder_pi]] will be used. Some changes to the settings for the repository on GitHub are needed.
 
-=====   Plugin Adaptation   =====
+### Plugin Adaptation
 
 **[[adapt|Plugin Adaptation]]**
 
