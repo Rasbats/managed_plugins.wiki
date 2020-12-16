@@ -75,5 +75,9 @@ should read:
 **Travis**
 The scripts copied from ShipDriver do not have execute permission. As a result permission to run is denied.
 
+![2.travis.error.jpg](https://github.com/Rasbats/managed/blob/main/images/build.errors/2.travis.error.jpg)
+
 **CircleCI**
 The scripts copied from ShipDriver do not have execute permission. As a result permission to run is denied.
+
+![3.circleci.error.jpg](https://github.com/Rasbats/managed/blob/main/images/build.errors/3.circleci.error.jpg)
