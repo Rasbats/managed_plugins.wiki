@@ -23,7 +23,7 @@ This GitHub repo is a fork of opencpn/plugins: [https://github.com/opencpn/plugi
 
 *  Dont forget the password...
 *  Register the new public key (displayed by new-credentials) as a deployment key with write permissions on your github plugins repo (in Settings | Deploy keys)
-*   Script will create an encrypted private + a public key in the *ci* directory. Commit and push these:
+*   Script will create an encrypted private + a public key in the *ci* directory. Commit and push these to Github TideFinder.
 
 ## pull request from plugins
 
