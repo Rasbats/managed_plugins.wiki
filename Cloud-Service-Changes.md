@@ -57,4 +57,9 @@ set(OCPN_RELEASE_REPO
     "Default repository for tagged builds not matching 'beta'"
 )`
 
-Make a small non-important change to one of the files and push to the GitHub TideFinder repol.
+Make a small non-important change to one of the files and push to the GitHub TideFinder repo.
+
+**Now check the Cloud services for errors**
+
+![1.appveyor.error.jpg](https://github.com/Rasbats/managed/blob/main/images/build.errors/1.appveyor.error.jpg)
+
