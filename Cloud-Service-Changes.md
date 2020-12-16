@@ -1,4 +1,4 @@
-Now that the changes have been made to the plugin files and a backup made the GitHub repo is updated with the file changes.
+Now that the changes have been made to the plugin files and a backup made the GitHub TideFinder repo is updated with the file changes.
  
 ### GitHub
 
