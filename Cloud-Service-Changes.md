@@ -35,3 +35,26 @@ Use the plugins clone SSH url and the password you used for making the keys to c
 The Environment Variables should be similar to this.
 
 ![3.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/3.plugins.jpg)
+
+### Experimenting with a new build
+
+So far none of the pushes to the GitHub TideFinder repo have been tagged. We will continue like this as we test the build.
+
+`# -------- Options ----------
+
+set(OCPN_TEST_REPO
+    "opencpn/tidefinder-alpha"
+    CACHE STRING "Default repository for untagged builds"
+)
+set(OCPN_BETA_REPO
+    "opencpn/tidefinder-beta"
+    CACHE STRING 
+    "Default repository for tagged builds matching 'beta'"
+)
+set(OCPN_RELEASE_REPO
+    "opencpn/tidefinder-prod"
+    CACHE STRING 
+    "Default repository for tagged builds not matching 'beta'"
+)`
+
+Make a small non-important change to one of the files and push to the GitHub TideFinder repol.
