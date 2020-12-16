@@ -12,7 +12,7 @@
 
 ## Addition for MacOSX
 
-  * wxInitAllImageHandlers(); (Ensures the png image is recognised on the Mac)
+  * wxInitAllImageHandlers(): Ensures the png image is recognised on the Mac
 
 <code>
 TideFinder_pi::TideFinder_pi(void *ppimgr)
