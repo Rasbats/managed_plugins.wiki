@@ -10,6 +10,6 @@ A managed plugin will nearly always start as a 'legacy' plugin that installs loc
 
 The reference plugin where the development work has been carried out is [[ShipDriver|https://github.com/Rasbats/shipdriver_pi]] (Master branch). To show the process from the start [[another plugin|https://github.com/Rasbats/TideFinder_pi]] is used as an illustration.
 
-[[Alternative Workflow for Managed Plugins|alternative|]]
+[[Alternative Workflow for Managed Plugins|alternative-workflow|]]
 
 
