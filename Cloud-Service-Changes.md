@@ -10,6 +10,8 @@ After the build the changes made in your plugins clone/auto branch can be pushed
 ## Providing the link with your OpenCPN/plugins clone
 
  Run the script *ci/new-credentials* in your plugin repo. Script will ask for your ssh url to your plugins repo and a secret password.
+![1.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
+
 *  Dont forget the password...
 *  Register the new public key (displayed by new-credentials) as a deployment key with write permissions on your github plugins repo (in Settings | Deploy keys)
 *   Script will create an encrypted private + a public key in the *ci* directory. Commit and push these:
@@ -26,4 +28,6 @@ Add the Environment Variable for Cloudsmith - this is the CLOUDSMITH_API_KEY tha
 
 ![2.cc.environment.jpg](https://github.com/Rasbats/managed/blob/main/images/2.cc.environment.jpg)
 
-![1.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
+Use the plugins clone SSH url and the password you used for making the keys to create further Environment Variables in the CircleCI TideFinder project.
+
+![2.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/2.plugins.jpg)
