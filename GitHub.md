@@ -18,9 +18,9 @@ This Rasbats GitHub repo is a fork of opencpn/plugins: [https://github.com/openc
 Create an 'auto' branch. This branch will receive the plugin metadata files made by the builders. This can be done like this:
 
 `       
-*         $ cd plugins
-*         $ git checkout -b auto master
-*         $ git push origin auto:auto
+*$ cd plugins
+*$ git checkout -b auto master
+* $ git push origin auto:auto
 `
 
 ## Providing the link to your opencpn/plugins fork
