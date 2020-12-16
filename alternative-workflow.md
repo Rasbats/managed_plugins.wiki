@@ -28,7 +28,7 @@ Hosts a virtual machine for the creation of installers for the Raspbian ARMHF sy
 
 A virtual machine for making Windows OS installers.
 
-**[[5. github|GitHub]]**
+**[[5. GitHub|GitHub]]**
 
 For this guide the plugin [[TideFinder_pi|https://github.com/Rasbats/TideFinder_pi]] will be used. Some changes to the settings for the repository on GitHub are needed.
 
