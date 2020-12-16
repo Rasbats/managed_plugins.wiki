@@ -15,3 +15,8 @@ The changes to the plugin files have been [[shown here|CodeChange]]. They are pu
 ## plugins
 
 This GitHub repo is a fork of opencpn/plugins: [https://github.com/opencpn/plugins](https://github.com/opencpn/plugins)
+[[Making a deploy key to allow Cloud Services to update the 'auto' branch|Cloud-Service-Changes#providing-the-link-with-your-opencpnplugins-clone]]
+
+## pull request from plugins
+
+
