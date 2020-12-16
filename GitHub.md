@@ -14,7 +14,7 @@ The changes to the plugin files have been [[shown here|CodeChange]]. They are pu
 
 ## plugins
 
-This GitHub repo is a fork of opencpn/plugins: [https://github.com/opencpn/plugins](https://github.com/opencpn/plugins)
+This Rasbats GitHub repo is a fork of opencpn/plugins: [https://github.com/opencpn/plugins](https://github.com/opencpn/plugins)
 
 ## Providing the link to your opencpn/plugins fork
 
