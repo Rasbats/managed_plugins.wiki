@@ -1,6 +1,6 @@
-====== Managed Plugins for OpenCPN ======
+### Managed Plugins for OpenCPN
 
-===== Introduction =====
+## Introduction
 
 Alec Leamas is the main architect of the managed plugin system for OpenCPN. His guide is [[https://github.com/leamas/OpenCPN/wiki|here]].
 
@@ -10,6 +10,6 @@ A managed plugin will nearly always start as a 'legacy' plugin that installs loc
 
 The reference plugin where the development work has been carried out is [[https://github.com/Rasbats/shipdriver_pi|ShipDriver]] (Master branch). To show the process from the start [[https://github.com/Rasbats/TideFinder_pi|another plugin]] is used as an illustration.
 
-[[alternative|Alternative Workflow for Managed Plugins]]
+[[Alternative Workflow for Managed Plugins|alternative|]]
 
 
