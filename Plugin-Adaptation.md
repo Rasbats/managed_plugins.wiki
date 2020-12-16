@@ -6,7 +6,7 @@ Make the following changes to the plugin source code.
 
   * **Use API 16:**  Update the source code to use API 16.
   * **Change the method for finding the data directory:**  Use GetPluginDataDir instead of GetpDataDir
-Examples of code changes are [[:managed:codechange|shown here]].
+Examples of code changes are [[shown here|codechange]].
 
 ## Replace/add files to enable CI (Continuous Integration)
 
