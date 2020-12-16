@@ -31,3 +31,7 @@ Add the Environment Variable for Cloudsmith - this is the CLOUDSMITH_API_KEY tha
 Use the plugins clone SSH url and the password you used for making the keys to create further Environment Variables in the CircleCI TideFinder project.
 
 ![2.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/2.plugins.jpg)
+
+The Environment Variables should be similar to this.
+
+![3.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/3.plugins.jpg)
