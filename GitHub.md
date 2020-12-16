@@ -32,8 +32,9 @@ Create an 'auto' branch. This branch will receive the plugin metadata files made
 
 ## pull request from plugins
 
-The builds will make commits in your plugins auto branch, one for each build. To make
-a PR from these do something like:
+The builds will make commits in your plugins auto branch, one for each build. These commits are the metadata files which work with the plugin installer of the main OpenCPN program. In beta and production mode they become part of the beta and master catalogs of plugins in OpenCPN.
+
+To make a PR from these do something like:
 
     * $ git checkout auto
     * $ git rebase master
