@@ -1,6 +1,6 @@
-====== Alternative Workflow for Managed Plugins ======
+### Alternative Workflow for Managed Plugins
 
-===== Cloud Services =====
+### Cloud Services
 
 The following free opensource accounts/services are required:
 
