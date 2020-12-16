@@ -4,7 +4,7 @@
 
 Alec Leamas is the main architect of the managed plugin system for OpenCPN. His guide is [[https://github.com/leamas/OpenCPN/wiki|here]].
 
-The [[:opencpn:developer_manual:pi_installer_summary|OpenCPN Developers Manual ]]has extensive documentation for managed plugins but the workflow described in the manual differs significantly from the process described in this guide.
+The [[OpenCPN Developers Manual|https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:developer_manual:pi_installer_summary]]has extensive documentation for managed plugins but the workflow described in the manual differs significantly from the process described in this guide.
 
 A managed plugin will nearly always start as a 'legacy' plugin that installs locally on the developers machine. Alec has provided new scripts to build a managed version of the plugin for OpenCPN. The legacy plugin is the starting point and the purpose of this guide is to describe the steps involved. The aim is to simplify the workflow.
 
