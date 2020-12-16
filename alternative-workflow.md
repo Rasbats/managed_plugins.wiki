@@ -38,6 +38,5 @@ Go to this section for a description of the additional files needed to enable th
 
 **[[Cloud Service Changes|Cloud Service Changes]]**
 
-Go to this section for a description of the additional files needed to enable the plugin to be compiled and hosted by the cloud services. Also the changes to CMakeLists.txt for the plugin and the changes to the source code.
-
+Environment variables are added to appveyor, circleci and travis. Changes are needed for the GitHub TideFinder and Plugins repositories.
 
