@@ -10,4 +10,9 @@ Two Rasbats GitHub repos are involved in the managed build.
 
 ## TideFinder_pi
 
-The changes to the plugin files have been [[shown here|CodeChange]].
+The changes to the plugin files have been [[shown here|CodeChange]]. They are pushed to the GitHub repo.
+
+
+## plugins
+
+This GitHub repo is a clone of OpenCPN/plugins: 
