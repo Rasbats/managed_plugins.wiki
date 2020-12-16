@@ -61,6 +61,8 @@ Make a small non-important change to one of the files and push to the GitHub Tid
 
 **Now check the Cloud services for errors**
 
+**Appveyor
+
 The appveyor log shows that there is an error in CMakeLists.txt. 
 `add_library(${CMAKE_PROJECT_NAME} SHARED ${SRC})
 `
