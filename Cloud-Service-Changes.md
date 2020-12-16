@@ -1,12 +1,10 @@
 Now that the changes have been made to the plugin files and a backup made the GitHub repo are updated with the file changes.
  
 ### GitHub
-  -Run the script *ci/new-credentials* in your plugin repo. Script will ask
-    for your ssh url to your plugins repo and a secret password.
-  - Dont forget the password...
-  - Register the new public key (displayed by new-credentials) as a deployment
-    key with write permissions on your github plugins repo
-    (in *Settings | Deploy keys*)
-  - Script will create an encrypted private + a public key in the *ci*
-    directory. Commit and push these:
+ Run the script *ci/new-credentials* in your plugin repo. Script will ask for your ssh url to your plugins repo and a secret password.
+*  Dont forget the password...
+*  Register the new public key (displayed by new-credentials) as a deployment key with write permissions on your github plugins repo (in Settings | Deploy keys)
+*   Script will create an encrypted private + a public key in the *ci* directory. Commit and push these:
+
+### CircleCI
 
