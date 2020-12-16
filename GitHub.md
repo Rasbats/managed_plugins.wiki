@@ -18,7 +18,7 @@ This Rasbats GitHub repo is a fork of opencpn/plugins: [https://github.com/openc
 
 ## Providing the link to your opencpn/plugins fork
 
- Run the script *ci/new-credentials* in your plugin repo. Script will ask for the ssh url to your plugins repo and a secret password.
+ Run the script *ci/new-credentials* in your plugins repo. Script will ask for the ssh url to your plugins repo and a secret password.
 ![1.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
 
 *  Dont forget the password...
