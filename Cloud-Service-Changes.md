@@ -25,3 +25,5 @@ Select Environment Variables
 Add the Environment Variable for Cloudsmith - this is the CLOUDSMITH_API_KEY that was saved previously
 
 ![2.cc.environment.jpg](https://github.com/Rasbats/managed/blob/main/images/2.cc.environment.jpg)
+
+![1.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
