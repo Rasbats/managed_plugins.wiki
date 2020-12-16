@@ -7,15 +7,6 @@ At the same time as installers for the TideFinder plugin are made the metadata f
 
 After the build the changes made in your plugins clone/auto branch can be pushed to the plugins clone/master branch ready for a pull request to OpenCPN/plugins.
 
-## Providing the link with your OpenCPN/plugins clone
-
- Run the script *ci/new-credentials* in your plugin repo. Script will ask for the ssh url to your plugins repo and a secret password.
-![1.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
-
-*  Dont forget the password...
-*  Register the new public key (displayed by new-credentials) as a deployment key with write permissions on your github plugins repo (in Settings | Deploy keys)
-*   Script will create an encrypted private + a public key in the *ci* directory. Commit and push these:
-
 ### CircleCI
 
 Go to the project settings for TideFinder
