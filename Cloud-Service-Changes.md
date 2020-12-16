@@ -8,3 +8,8 @@ Now that the changes have been made to the plugin files and a backup made the Gi
 
 ### CircleCI
 
+Go to the project settings for TideFinder
+
+[1.cc.environment.jpg](https://github.com/Rasbats/managed/tree/main/images/1.cc.environment.jpg)
+
+[2.cc.environment.jpg](https://github.com/Rasbats/managed/tree/main/images/2.cc.environment.jpg)
