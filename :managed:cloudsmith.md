@@ -1,6 +1,6 @@
 ====== Cloudsmith ======
 
-{{:managed:1cloudsmith.jpg?nolink&|1cloudsmith.jpg}}
+![](https://github.com/Rasbats/managed/images/1cloudsmith.jpg)
 
 ===== Sign Up =====
 
