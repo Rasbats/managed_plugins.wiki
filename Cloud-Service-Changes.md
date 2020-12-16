@@ -10,6 +10,10 @@ Now that the changes have been made to the plugin files and a backup made the Gi
 
 Go to the project settings for TideFinder
 
+Select Environment Variables
+
 ![1.cc.environment.jpg](https://github.com/Rasbats/managed/blob/main/images/1.cc.environment.jpg)
+
+Add the Environment Variable for Cloudsmith - this is the CLOUDSMITH_API_KEY that was saved previously
 
 ![2.cc.environment.jpg](https://github.com/Rasbats/managed/blob/main/images/2.cc.environment.jpg)
