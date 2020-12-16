@@ -1,6 +1,6 @@
 ====== Cloudsmith ======
 
-![1.cloudsmith.jpg](https://github.com/Rasbats/managed/tree/main/images/1cloudsmith.jpg)
+![1.cloudsmith.jpg](https://github.com/Rasbats/managed/blob/main/images/1cloudsmith.jpg)
 
 ===== Sign Up =====
 
@@ -32,39 +32,38 @@ able to accept the invitation.
 
 **Once the invite is accepted you will see the OpenCPN organisation details.**
 
-{{:managed:2cloudsmith.jpg?nolink&|2cloudsmith.jpg}}
+![2.cloudsmith.jpg](https://github.com/Rasbats/managed/blob/main/images/2cloudsmith.jpg)
 
 **Many repositories have packages already in place.**
 
-{{:managed:3cloudsmith.jpg?nolink&|3cloudsmith.jpg}}**To create the repositories for TideFinder click the plus sign at the right of the screen.**{{:managed:4cloudsmith.jpg?nolink&|4cloudsmith.jpg}}
+![3.cloudsmith.jpg](https://github.com/Rasbats/managed/blob/main/images/3cloudsmith.jpg)**To create the repositories for TideFinder click the plus sign at the right of the screen.**![4.cloudsmith.jpg](https://github.com/Rasbats/managed/blob/main/images/4cloudsmith.jpg)
 
 **Enter the details for the repository starting with the alpha (experimental) repo.**
 
-{{:managed:5cloudsmith.jpg?nolink&|5cloudsmith.jpg}}
+![5.cloudsmith.jpg](https://github.com/Rasbats/managed/blob/main/images/5cloudsmith.jpg)
 
 **Repeat for the beta and prod (production) repositories.**
 
-{{:managed:6cloudsmith.jpg?nolink&|6cloudsmith.jpg}}
+![6.cloudsmith.jpg](https://github.com/Rasbats/managed/blob/main/images/6cloudsmith.jpg)
 
 **Three repos have been created.**
 
-{{:managed:7cloudsmith.jpg?nolink&|7cloudsmith.jpg}}
+![7.cloudsmith.jpg](https://github.com/Rasbats/managed/blob/main/images/7cloudsmith.jpg)
 
 **While we are working with Cloudsmith it is useful to adjust the lifecyle setting for the repositories. Use Admin Access to each repo.**
 
-{{:managed:8cloudsmith.jpg?nolink&|8cloudsmith.jpg}}
+![8.cloudsmith.jpg](https://github.com/Rasbats/managed/blob/main/images/8cloudsmith.jpg)
 
 **The only setting needed is Retention Rules.**
 
-{{:managed:9cloudsmith.jpg?nolink&|9cloudsmith.jpg}}
+![9.cloudsmith.jpg](https://github.com/Rasbats/managed/blob/main/images/9cloudsmith.jpg)
 
 **Disable the 'Limit By Days' and press the Update button.**
 
-{{:managed:10cloudsmith.jpg?nolink&|10cloudsmith.jpg}}
+![10.cloudsmith.jpg](https://github.com/Rasbats/managed/blob/main/images/10cloudsmith.jpg)
 
 **Repeat for the beta and prod (production) repositories.**
 
 **While using Cloudsmith make a note of the API Key. This can be copy/pasted to a file on your PC for use later.**
-
-{{:managed:11cloudsmith.jpg?nolink&|11cloudsmith.jpg}}
+![11.cloudsmith.jpg](https://github.com/Rasbats/managed/blob/main/images/11cloudsmith.jpg)
 
