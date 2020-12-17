@@ -16,5 +16,5 @@
 
 ![4.appveyor.jpg](https://github.com/Rasbats/managed/blob/main/images/4.appveyor.jpg)
 
-[[Return to the other cloud builders|alternative]]
+[[Return to the other cloud builders|Alternative Workflow]]
 
