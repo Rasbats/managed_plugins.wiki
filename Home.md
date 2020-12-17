@@ -1,6 +1,6 @@
 ### Managed Plugins for OpenCPN
 
-## The overall managed plugin flow.
+## The overall managed plugin flow
 
 Eventually, a managed plugin is available for an OpenCPN user in the Plugins
 options dialog. Here, a number of plugins are available for users so the can 
