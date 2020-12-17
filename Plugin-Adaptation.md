@@ -45,7 +45,6 @@ Use the ShipDriver files/directories to make the changes required.
   * TideFinder-plugin.xml.in
   * org.opencpn.OpenCPN.Plugin.TideFinder.yaml
   * appveyor.yml
-  * ci/circleci-build-flatpak.sh
 
 It may be easiest to use two text editor windows, one showing the TideFinder file with the other showing ShipDriver.
 
@@ -72,8 +71,4 @@ This file is found in the 'flatpak' directory. Just 3 name substitutions.
 # appveyor.yml
 
 Just one substitution.
-
-# ci/circleci-build-flatpak.sh
-
-Change ShipDriver to TideFinder in "MANIFEST="
 
