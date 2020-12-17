@@ -24,5 +24,7 @@ Sign up with GitHub at this page: [[http://circleci.com/signup/|http://circleci.
 
 ![6.circleci.jpg](https://github.com/Rasbats/managed/blob/main/images/6.circleci.jpg)
 
-[[Return to the other cloud builders|alternative]]
+Circleci requires user to manually request a MacOS builder before it can be used. This process has been working flawlessly.
+
+[[Return to the other cloud builders|Alternative-Workflow]]
 
