@@ -36,9 +36,9 @@ Use the ShipDriver files/directories to make the changes required.
   * COPYING
   * DEPENDENCIES.md
   * README-git.md
-  * shipdriver-plugin.xml.in** (rename as TideFinder-plugin.xml.in)**
+  * shipdriver-plugin.xml.in  (**rename as TideFinder-plugin.xml.in**)
 
-Files to edit## 
+##Files to edit
 
   * README.md
   * CMakeLists.txt
