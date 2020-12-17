@@ -73,3 +73,7 @@ This file is found in the 'flatpak' directory. Just 3 name substitutions.
 
 Just one substitution.
 
+# ci/circleci-build-flatpak.sh
+
+Change ShipDriver to TideFinder in "MANIFEST="
+
