@@ -32,7 +32,10 @@ Create an 'auto' branch. This branch will receive the plugin metadata files made
 
 ## pull request from plugins
 
-The builds will make commits in your plugins auto branch, one for each build. These commits are the metadata files which work with the plugin installer of the main OpenCPN program. In beta and production mode they become part of the beta and master catalogs of plugins in OpenCPN.
+Before making the pull request to opencpn/plugins make sure your fork is up to date. [This guide](https://rick.cogley.info/post/update-your-forked-repository-directly-on-github/) has been found useful.
+
+
+The builders will make commits in your plugins auto branch, one for each build. These commits are the metadata files which work with the plugin installer of the main OpenCPN program. In beta and production mode they become part of the beta and master catalogs of plugins in OpenCPN.
 
 To make a PR from these do something like:
 
