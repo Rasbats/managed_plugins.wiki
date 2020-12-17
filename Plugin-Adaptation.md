@@ -6,8 +6,8 @@ Make the following changes to the plugin source code.
 
   * **Use API 16:**  Update the source code to use API 16.
 
-  * **Change the method for finding the data directory:**x  Use GetPluginDataDir instead of GetpDataDir Examples of code changes are [[shown here|codechange]].
-  * ** These changes should be enough for most plugins. However, more exotic plugins might need to consider the more complete list at   https://github.com/leamas/OpenCPN/wiki/Plugin-adaptation
+  * **Change the method for finding the data directory:**  Use GetPluginDataDir instead of GetpDataDir Examples of code changes are [[shown here|codechange]].
+  * These changes should be enough for most plugins. However, more exotic plugins might need to consider the more complete list at   https://github.com/leamas/OpenCPN/wiki/Plugin-adaptation
  
 ## Replace/add files to enable CI (Continuous Integration)
 
