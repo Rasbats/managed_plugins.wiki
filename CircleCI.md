@@ -20,7 +20,7 @@ Sign up with GitHub at this page: [[http://circleci.com/signup/|http://circleci.
 
 ![1.enviro.appveyor.jpg](https://github.com/Rasbats/managed/blob/main/images/appveyor/1.enviro.appveyor.jpg)
 
-**Start building.**
+## Start building
 
 ![5.circleci.jpg](https://github.com/Rasbats/managed/blob/main/images/5.circleci.jpg)
 
