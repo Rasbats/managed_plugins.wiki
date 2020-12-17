@@ -20,7 +20,7 @@ The [[OpenCPN Developers Manual|https://opencpn.org/wiki/dokuwiki/doku.php?id=op
 
 A managed plugin will nearly always start as a 'legacy' plugin that installs locally on the developers machine. Alec has provided new scripts to build a managed version of the plugin for OpenCPN. The legacy plugin is the starting point and the purpose of this guide is to describe the steps involved. The aim is to simplify the workflow.
 
-The reference plugin where the development work has been carried out is [[ShipDriver|https://github.com/Rasbats/shipdriver_pi]] (Master branch). To show the process from the start [[another plugin|https://github.com/Rasbats/TideFinder_pi]] is used as an illustration.
+The reference plugin where the development work has been carried out is [[ShipDriver|https://github.com/Rasbats/shipdriver_pi]] (Master branch). To show the process from the start [[TideFinder|https://github.com/Rasbats/TideFinder_pi]] is used as an illustration.
 
 [[Alternative Workflow for Managed Plugins|Alternative-Workflow|]]
 
