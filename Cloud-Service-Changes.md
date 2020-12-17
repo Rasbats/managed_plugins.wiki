@@ -54,7 +54,7 @@ set(OCPN_RELEASE_REPO
 
 Make a small non-important change to one of the files and push to the GitHub TideFinder repo.
 
-**Now check the Cloud services for errors**
+## Now check the Cloud services for errors
 
 **Appveyor**
 
@@ -71,6 +71,12 @@ should read:
 The scripts copied from ShipDriver do not have execute permission. As a result permission to run is denied.
 
 ![2.travis.error.jpg](https://github.com/Rasbats/managed/blob/main/images/build.errors/2.travis.error.jpg)
+
+This results from copying script files from ShipDriver to TideFinder on Windows. Permissions are not copied. To set these again the Git command can be used for the scripts in ci/.
+
+* git update-index  --chmod=+x foo.sh
+* git commit -m "Adding execute permissions to foo.sh"
+* git push
 
 **CircleCI**
 The scripts copied from ShipDriver do not have execute permission. As a result permission to run is denied.
