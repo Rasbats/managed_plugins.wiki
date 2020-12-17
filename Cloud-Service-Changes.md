@@ -27,6 +27,10 @@ The Environment Variables should be similar to this.
 
 ![3.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/3.plugins.jpg)
 
+## Appveyor
+
+**Set the environment variables**
+
 ### Experimenting with a new build
 
 So far none of the pushes to the GitHub TideFinder repo have been tagged. We will continue like this as we test the build.
