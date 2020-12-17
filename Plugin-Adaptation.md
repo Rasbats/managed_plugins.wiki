@@ -19,7 +19,7 @@ Use the ShipDriver files/directories to make the changes required.
 
   * .circleci
   * ci
-  * flatpak **(rename org.opencpn.OpenCPN.Plugin.ShipDriver.yaml as org.opencpn.OpenCPN.Plugin.TideFinder.yaml)**
+  * flatpak (**rename org.opencpn.OpenCPN.Plugin.ShipDriver.yaml as org.opencpn.OpenCPN.Plugin.TideFinder.yaml**)
   * libs
   * mingw
 
