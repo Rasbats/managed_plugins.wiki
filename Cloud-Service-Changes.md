@@ -82,3 +82,5 @@ This results from copying script files from ShipDriver to TideFinder on Windows.
 The scripts copied from ShipDriver do not have execute permission. As a result permission to run is denied.
 
 ![3.circleci.error.jpg](https://github.com/Rasbats/managed/blob/main/images/build.errors/3.circleci.error.jpg)
+
+Again this is due to copying files on Windows. Once set as above the build will work.
