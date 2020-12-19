@@ -72,3 +72,4 @@ This file is found in the 'flatpak' directory. Just 3 name substitutions.
 
 Just one substitution.
 
+[[Return to the guide|Alternative Workflow]]
