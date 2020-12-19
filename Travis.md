@@ -16,5 +16,5 @@
 
 ![3.travis.jpg](https://github.com/Rasbats/managed/blob/main/images/3.travis.jpg)
 
-[[Back to the Cloud Services|alternative]]
+[[Return to the other cloud builders|Alternative Workflow]]
 
