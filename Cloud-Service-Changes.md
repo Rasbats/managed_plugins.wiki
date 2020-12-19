@@ -56,6 +56,8 @@ Make a small non-important change to one of the files and push to the GitHub Tid
 
 ## Now check the Cloud services for errors
 
+If any build fails the log for the builder is useful for fixing errors in the code and/or scripts.
+
 **Appveyor**
 
 The appveyor log shows that there is an error in CMakeLists.txt. 
@@ -84,3 +86,5 @@ The scripts copied from ShipDriver do not have execute permission. As a result p
 ![3.circleci.error.jpg](https://github.com/Rasbats/managed/blob/main/images/build.errors/3.circleci.error.jpg)
 
 Again this is due to copying files on Windows. Once set as above the build will work.
+
+[[Return to the guide|Alternative Workflow]]
