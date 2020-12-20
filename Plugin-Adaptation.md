@@ -1,4 +1,4 @@
-### Changes needed for the plugin
+### Adapting the legacy plugin
 
 ## Source Code Changes
 
