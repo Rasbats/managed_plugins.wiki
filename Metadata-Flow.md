@@ -14,3 +14,5 @@ The catalog is maintained in the [plugins project](https://github.com/opencpn/pl
 * Make a pull request against the plugins project.
 
 The flow is supported by the git-based workflow described in the file README-git.md. The basic idea is that the developer has a clone of the plugins project, and that metadata from the builds is automatically pushed to this clone. See the file README-git.md for details.
+
+[[Return to the home page|Alternative Workflow]]
