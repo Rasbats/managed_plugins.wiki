@@ -30,5 +30,5 @@ Sign up with GitHub at this page: [[http://circleci.com/signup/|http://circleci.
 
 Circleci requires user to manually request a MacOS builder before it can be used. This process has been working flawlessly.
 
-[[Return to the other cloud builders|Alternative-Workflow]]
+[[Return to the main guide|Alternative-Workflow]]
 
