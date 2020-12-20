@@ -32,9 +32,15 @@ Create an 'auto' branch. This branch will receive the plugin metadata files made
 
 ## Building the plugin
 
-When the changes have been made to the plugin it is a good idea to make an untagged build.
+When the changes have been made to the plugin it is a good idea to make an untagged build. The builds will arrive in the Cloudsmith opencpn/tidefinder-alpha repository. The plugin can be tested for functionality by using the **Import plugin...** button in OpenCPN.
 
-![1.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
+The untagged build metadata files are not pushed to the auto branch of your GitHub plugins repo.
+
+Now a tagged build can be made. This build pushes the plugin tarballs and metadata xml files to Cloudsmith opencpn/tidefinder-beta. At the same time the metadata files are pushed to the auto branch of your GitHub plugins repo.
+
+
+
+![1.tidefinder.beta.repo.jpg](https://github.com/Rasbats/managed/blob/main/images/cloudsmith/1.tidefinder.beta.repo.jpg)
 
 ## pull request from plugins
 
