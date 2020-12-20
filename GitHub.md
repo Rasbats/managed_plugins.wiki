@@ -27,7 +27,7 @@ Create an 'auto' branch. This branch will receive the plugin metadata files made
 ![1.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
 
 *  Dont forget the password...
-*  Register the new public key (displayed by new-credentials) as a deployment key with write permissions on your github plugins repo (in Settings | Deploy keys)
+*  Register the new public key (displayed by new-credentials) as a deployment key with write permissions (allow write access) on your github plugins repo (in Settings | Deploy keys)
 *   Script will create an encrypted private + a public key in the *ci* directory. Commit and push these to Github TideFinder.
 
 ## Building the plugin
