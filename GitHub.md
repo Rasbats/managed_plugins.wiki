@@ -30,6 +30,12 @@ Create an 'auto' branch. This branch will receive the plugin metadata files made
 *  Register the new public key (displayed by new-credentials) as a deployment key with write permissions on your github plugins repo (in Settings | Deploy keys)
 *   Script will create an encrypted private + a public key in the *ci* directory. Commit and push these to Github TideFinder.
 
+## Building the plugin
+
+When the changes have been made to the plugin it is a good idea to make an untagged build.
+
+![1.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
+
 ## pull request from plugins
 
 Before making the pull request to opencpn/plugins make sure your fork is up to date. [This guide](https://rick.cogley.info/post/update-your-forked-repository-directly-on-github/) has been found useful.
