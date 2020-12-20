@@ -36,11 +36,11 @@ When the changes have been made to the plugin it is a good idea to make an untag
 
 The untagged build metadata files are not pushed to the auto branch of your GitHub plugins repo.
 
-Now a tagged build can be made. This build pushes the plugin tarballs and metadata xml files to Cloudsmith opencpn/tidefinder-beta. At the same time the metadata files are pushed to the auto branch of your GitHub plugins repo.
-
-
+Now a tagged beta build can be made. This build pushes the plugin tarballs and metadata xml files to Cloudsmith opencpn/tidefinder-beta. At the same time the metadata files are pushed to the auto branch of your GitHub plugins repo.
 
 ![1.tidefinder.beta.repo.jpg](https://github.com/Rasbats/managed/blob/main/images/cloudsmith/1.tidefinder.beta.repo.jpg)
+
+The beta build can be tested in the same way as the experimental untagged version.
 
 ## pull request from plugins
 
