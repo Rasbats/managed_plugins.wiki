@@ -22,6 +22,8 @@ A managed plugin will nearly always start as a 'legacy' plugin that installs loc
 
 The reference plugin where the development work has been carried out is [[ShipDriver|https://github.com/Rasbats/shipdriver_pi]] (Master branch). To show the process from the start [[TideFinder|https://github.com/Rasbats/TideFinder_pi]] is used as an illustration.
 
+Mike Rossiter, who developed the ShipDriver and TideFinder plugins assisted by testing the workflow. He has produced this guide to assist developers in making a managed plugin. Please note any errors or omissions using the issues tab of this GitHub repository.
+
 [[Alternative Workflow for Managed Plugins|Alternative-Workflow|]]
 
 
