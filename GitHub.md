@@ -44,3 +44,4 @@ To make a PR from these do something like:
     * $ git checkout master
     * $ git merge --squash auto
 
+[[Return to the main guide|Alternative Workflow]]
