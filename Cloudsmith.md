@@ -76,3 +76,5 @@ able to accept the invitation.
 
 **While using Cloudsmith make a note of the API Key. This can be copy/pasted to a file on your PC for use later.**
 ![11.cloudsmith.jpg](https://github.com/Rasbats/managed/blob/main/images/11cloudsmith.jpg)
+
+[[Return to the main guide|Alternative Workflow]]
