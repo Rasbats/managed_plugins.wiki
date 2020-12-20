@@ -50,3 +50,5 @@ TideFinder_pi::TideFinder_pi(void *ppimgr)
 
 **Several source code files are involved in these changes, not just TideFinder_pi.cpp.**
 
+[[Back to the main guide|Alternative Workflow]]
+
