@@ -87,4 +87,4 @@ The scripts copied from ShipDriver do not have execute permission. As a result p
 
 Again this is due to copying files on Windows. Once set as above the build will work.
 
-[[Return to the guide|Alternative Workflow]]
+[[Return to the main guide|Alternative Workflow]]
