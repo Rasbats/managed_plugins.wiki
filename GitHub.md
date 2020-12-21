@@ -46,11 +46,12 @@ auto is now a clone of the Beta branch. After the builds have been the metadata 
 
 ## Building the plugin
 
-# Checks
+**Checks**
 * Have the environment variables been entered for CircleCI, Travis and Appveyor?
 * Has a deploy key (with write permissions) been added to your OpenCPN/plugins fork repo?
 * Are the Cloudsmith repos ready to receive your builds?
 
+**Building**
 When the changes have been made to the plugin it is a good idea to make an untagged build. The builds will arrive in the Cloudsmith opencpn/tidefinder-alpha repository. The plugin can be tested for functionality by using the **Import plugin...** button in OpenCPN.
 
 The untagged build metadata files are not pushed to the auto branch of your GitHub OpenCPN/plugins fork repo.
