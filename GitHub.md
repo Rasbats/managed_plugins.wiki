@@ -57,11 +57,13 @@ When the changes have been made to the plugin it is a good idea to make an untag
 
 The untagged build metadata files are not pushed to the auto branch of your GitHub OpenCPN/plugins fork repo.
 
-Now a tagged beta build can be made. This build pushes the plugin tarballs and metadata xml files to Cloudsmith opencpn/tidefinder-beta. At the same time the metadata files are pushed to the auto branch of your GitHub OpenCPN/plugins fork repo.
+Now a tagged beta build can be made. The tag name needs to include the word 'beta'. For example 'v1.2.5-beta' This build pushes the plugin tarballs and metadata xml files to Cloudsmith opencpn/tidefinder-beta. At the same time the metadata files are pushed to the auto branch of your GitHub OpenCPN/plugins fork repo.
 
 ![1.tidefinder.beta.repo.jpg](https://github.com/Rasbats/managed/blob/main/images/cloudsmith/1.tidefinder.beta.repo.jpg)
 
 The beta build can be tested in the same way as the experimental untagged version. Use the **Import plugin...** button in OpenCPN.
+
+When you want the plugin to be added to the master catalog another tagged build is made. The tag name must not contain 'beta'. For example 'v1.2.5'. The source code for tagged builds, either beta or production ends up in GitHub TideFinder repo tag pages. The reason for using untagged builds initially is to avoid cluttering up this part of your GitHub repo.
 
 ## pull request from plugins
 
