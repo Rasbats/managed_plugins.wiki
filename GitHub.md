@@ -21,6 +21,16 @@ Create an 'auto' branch. This branch will receive the plugin metadata files made
 * $ git checkout -b auto master
 * $ git push origin auto:auto
 
+This new branch auto will be a clone of the master branch. After the builds the auto branch is merged with the master to allow a pull request to OpenCPN/plugins. Once applied this will add the metadata files for TideFinder to the Master catalog.
+
+If you want to push the metadata files for TideFinder into the Beta branch of your plugins repo use this:
+
+* $ cd plugins
+* $ git checkout -b auto Beta
+* $ git push origin auto:auto
+
+auto is now a clone of the Beta branch. After the builds have been the metadata files have been added to auto. The auto branch is then merged with the Beta and a pull request made to OpenCPN/plugins. When merged this will result in the metadata files for TideFinder being found in the beta catalog of OpenCPN.
+
 ## Providing the link to your opencpn/plugins fork
 
  Run the script *ci/new-credentials* in your plugins repo. The script will ask for the ssh url to your plugins repo and a secret password.
