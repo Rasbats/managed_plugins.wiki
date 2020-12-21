@@ -38,7 +38,7 @@ auto is now a clone of the Beta branch. After the builds have been the metadata 
 
 *  Dont forget the password...
 *  The script will create an encrypted private + a public key in the *ci* directory. Commit and push these to Github TideFinder.
-*  Register the new public key (displayed by new-credentials) as a deployment key with write permissions (allow write access) on your github OpenCPN plugins fork repo (in Settings | Deploy keys)
+*  Register the new public key (displayed by new-credentials) as a deployment key with write permissions (Allow write access) on your github OpenCPN plugins fork repo (in Settings | Deploy keys)
 
 ![10.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/10.deploy.key.jpg)
 
