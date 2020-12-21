@@ -15,7 +15,7 @@ The changes to the plugin files have been [[shown here|CodeChange]]. They are pu
 ## plugins
 
 This Rasbats GitHub repo is a fork of opencpn/plugins: [https://github.com/opencpn/plugins](https://github.com/opencpn/plugins).
-Create an 'auto' branch. This branch will receive the plugin metadata files made by the builders. This can be done like this:
+Create an 'auto' branch. This branch will receive the plugin metadata files made by the builders. Decide whether you want to add the metadata files to the master catalog or the beta catalog of OpenCPN. If using the master catalog:
       
 * $ cd plugins
 * $ git checkout -b auto master
@@ -56,14 +56,24 @@ The beta build can be tested in the same way as the experimental untagged versio
 
 Before making the pull request to opencpn/plugins make sure your fork is up to date. [This guide](https://rick.cogley.info/post/update-your-forked-repository-directly-on-github/) has been found useful.
 
-
 The builders will make commits in your plugins auto branch, one for each build. These commits are the metadata files which work with the plugin installer of the main OpenCPN program. In beta and production mode they become part of the beta and master catalogs of plugins in OpenCPN.
 
-To make a PR from these do something like:
+If you are adding the metadata files from your plugins auto branch to your plugins master branch it goes like this:
 
     * $ git checkout auto
     * $ git rebase master
     * $ git checkout master
     * $ git merge --squash auto
+
+A PR (pull request) can then be made from your plugins master branch for updating the master catalog of OpenCPN/plugins.
+
+If you configured for beta metadata files you need:
+
+    * $ git checkout auto
+    * $ git rebase Beta
+    * $ git checkout Beta
+    * $ git merge --squash auto
+
+The new TideFinder metadata files have been added to your plugins Beta branch. A PR results in updating the beta catalog of OpenCPN/plugins.
 
 [[Return to the main guide|Alternative Workflow]]
