@@ -27,7 +27,7 @@ Use the [ShipDriver files/directories](https://github.com/Rasbats/shipdriver_pi)
 
   * cmake
 
-# These ShipDriver files are added to the TideFinder directory:
+# These ShipDriver files are added to the TideFinder/ directory:
 
   * .cmake-format.yaml
   * .travis.yml
