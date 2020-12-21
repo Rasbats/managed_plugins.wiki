@@ -58,7 +58,7 @@ A draft copy using ShipMaker CMakeLists.txt can be used as a template for the ne
 
 ![2files.jpg](https://github.com/Rasbats/managed/blob/main/images/2files.jpg)
 
-Remove 'src/ocpn_plugin.h' from the source files.
+Remove 'src/ocpn_plugin.h' from the source files. This is in the libs/api-16 directory and used later, when building.
 
 # TideFinder-plugin.xml.in
 
