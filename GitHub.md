@@ -33,12 +33,12 @@ auto is now a clone of the Beta branch. After the builds have been the metadata 
 
 ## Providing the link to your opencpn/plugins fork
 
- Run the script *ci/new-credentials* in your plugins repo. The script will ask for the ssh url to your plugins repo and a secret password.
+ Run the script *ci/new-credentials* in the TideFinder repo. The script will ask for the ssh url to your plugins fork repo and a secret password.
 ![1.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
 
 *  Dont forget the password...
-*   Script will create an encrypted private + a public key in the *ci* directory. Commit and push these to Github TideFinder.
-*  Register the new public key (displayed by new-credentials) as a deployment key with write permissions (allow write access) on your github plugins repo (in Settings | Deploy keys)
+*  The script will create an encrypted private + a public key in the *ci* directory. Commit and push these to Github TideFinder.
+*  Register the new public key (displayed by new-credentials) as a deployment key with write permissions (allow write access) on your github OpenCPN plugins fork repo (in Settings | Deploy keys)
 
 ![10.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/10.deploy.key.jpg)
 
@@ -48,14 +48,14 @@ auto is now a clone of the Beta branch. After the builds have been the metadata 
 
 # Checks
 * Have the environment variables been entered for CircleCI, Travis and Appveyor?
-* Has a deploy key (with write permissions) been added to your plugins repo?
+* Has a deploy key (with write permissions) been added to your OpenCPN/plugins fork repo?
 * Are the Cloudsmith repos ready to receive your builds?
 
 When the changes have been made to the plugin it is a good idea to make an untagged build. The builds will arrive in the Cloudsmith opencpn/tidefinder-alpha repository. The plugin can be tested for functionality by using the **Import plugin...** button in OpenCPN.
 
-The untagged build metadata files are not pushed to the auto branch of your GitHub plugins repo.
+The untagged build metadata files are not pushed to the auto branch of your GitHub OpenCPN/plugins fork repo.
 
-Now a tagged beta build can be made. This build pushes the plugin tarballs and metadata xml files to Cloudsmith opencpn/tidefinder-beta. At the same time the metadata files are pushed to the auto branch of your GitHub plugins repo.
+Now a tagged beta build can be made. This build pushes the plugin tarballs and metadata xml files to Cloudsmith opencpn/tidefinder-beta. At the same time the metadata files are pushed to the auto branch of your GitHub OpenCPN/plugins fork repo.
 
 ![1.tidefinder.beta.repo.jpg](https://github.com/Rasbats/managed/blob/main/images/cloudsmith/1.tidefinder.beta.repo.jpg)
 
@@ -63,11 +63,13 @@ The beta build can be tested in the same way as the experimental untagged versio
 
 ## pull request from plugins
 
-Before making the pull request to opencpn/plugins make sure your fork is up to date. [This guide](https://rick.cogley.info/post/update-your-forked-repository-directly-on-github/) has been found useful.
+Before making the pull request to opencpn/plugins make sure your fork of this is up to date. [This guide](https://rick.cogley.info/post/update-your-forked-repository-directly-on-github/) has been found useful.
 
-The builders will make commits in your plugins auto branch, one for each build. These commits are the metadata files which work with the plugin installer of the main OpenCPN program. In beta and production mode they become part of the beta and master catalogs of plugins in OpenCPN.
+The builders will make commits in your plugins fork auto branch, one for each build. These commits are the metadata files which work with the plugin installer of the main OpenCPN program. In beta and production mode they become part of the beta and master catalogs of plugins in OpenCPN.
 
-If you are adding the metadata files from your plugins auto branch to your plugins master branch it goes like this:
+# Master catalog
+
+If you are adding the metadata files from your plugins auto branch to your OpenCPN/plugins fork master branch it goes like this:
 
     * $ git checkout auto
     * $ git rebase master
@@ -76,6 +78,8 @@ If you are adding the metadata files from your plugins auto branch to your plugi
 
 A PR (pull request) can then be made from your plugins master branch for updating the master catalog of OpenCPN/plugins.
 
+# beta catalog
+
 If you configured for beta metadata files you need:
 
     * $ git checkout auto
@@ -83,6 +87,6 @@ If you configured for beta metadata files you need:
     * $ git checkout Beta
     * $ git merge --squash auto
 
-The new TideFinder metadata files have been added to your plugins Beta branch. A PR results in updating the beta catalog of OpenCPN/plugins.
+The new TideFinder metadata files have been added to your OpenCPN/plugins fork Beta branch. A PR results in updating the beta catalog of OpenCPN/plugins, if it is accepted.
 
 [[Return to the main guide|Alternative Workflow]]
