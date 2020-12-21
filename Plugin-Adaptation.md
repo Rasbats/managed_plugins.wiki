@@ -11,7 +11,7 @@ Make the following changes to the plugin source code.
  
 ## Replace/add files to enable CI (Continuous Integration)
 
-Use the ShipDriver files/directories to make the changes required.
+Use the [ShipDriver files/directories](https://github.com/Rasbats/shipdriver_pi) to make the changes required.
 
 ![1files.jpg](https://github.com/Rasbats/managed/blob/main/images/1files.jpg)
 
