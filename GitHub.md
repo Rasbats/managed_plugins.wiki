@@ -37,10 +37,20 @@ auto is now a clone of the Beta branch. After the builds have been the metadata 
 ![1.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
 
 *  Dont forget the password...
-*  Register the new public key (displayed by new-credentials) as a deployment key with write permissions (allow write access) on your github plugins repo (in Settings | Deploy keys)
 *   Script will create an encrypted private + a public key in the *ci* directory. Commit and push these to Github TideFinder.
+*  Register the new public key (displayed by new-credentials) as a deployment key with write permissions (allow write access) on your github plugins repo (in Settings | Deploy keys)
+
+![9.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/9.deploy.key.jpg)
+
+![10.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/10.deploy.key.jpg)
+
 
 ## Building the plugin
+
+# Checks
+* Have the environment variables been entered for CircleCI, Travis and Appveyor?
+* Has a deploy key (with write permissions) been added to your plugins repo?
+* Are the Cloudsmith repos ready to receive your builds?
 
 When the changes have been made to the plugin it is a good idea to make an untagged build. The builds will arrive in the Cloudsmith opencpn/tidefinder-alpha repository. The plugin can be tested for functionality by using the **Import plugin...** button in OpenCPN.
 
