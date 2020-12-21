@@ -40,10 +40,9 @@ auto is now a clone of the Beta branch. After the builds have been the metadata 
 *   Script will create an encrypted private + a public key in the *ci* directory. Commit and push these to Github TideFinder.
 *  Register the new public key (displayed by new-credentials) as a deployment key with write permissions (allow write access) on your github plugins repo (in Settings | Deploy keys)
 
-![9.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/9.deploy.key.jpg)
-
 ![10.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/10.deploy.key.jpg)
 
+![9.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/9.deploy.key.jpg)
 
 ## Building the plugin
 
