@@ -50,7 +50,7 @@ Now a tagged beta build can be made. This build pushes the plugin tarballs and m
 
 ![1.tidefinder.beta.repo.jpg](https://github.com/Rasbats/managed/blob/main/images/cloudsmith/1.tidefinder.beta.repo.jpg)
 
-The beta build can be tested in the same way as the experimental untagged version.
+The beta build can be tested in the same way as the experimental untagged version. Use the **Import plugin...** button in OpenCPN.
 
 ## pull request from plugins
 
