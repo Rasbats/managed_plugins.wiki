@@ -2,7 +2,7 @@
 
 ## The overall managed plugin flow
 
-Eventually, a managed plugin is available for an OpenCPN user in the Plugins options dialog. Here, a number of plugins are available for users so the can just click on a plugin to install it.  The managed plugins workflow is the way a plugin becomes available for users in this UI dialog.
+A managed plugin becomes available for an OpenCPN user in the Plugins options dialog. Here, a number of plugins are available for users so the can just click on a plugin to install it.  The managed plugins workflow is the way a plugin becomes available for users in this UI dialog.
 
 In general, plugin code flows like
 
