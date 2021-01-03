@@ -4,7 +4,7 @@
 
 A managed plugin becomes available for an OpenCPN user in the Plugins options dialog. Here, a number of plugins are available for users so they can just click on a plugin to install it.  The managed plugins workflow is the way a plugin becomes available for users in this UI dialog.
 
-In general, plugin code flows like
+In general, plugin code flows like this:
 
   - Source code is stored and eventually tagged and released on Github 
   - As soon as a change is committed a number of builder services builds the code for around 10 platforms.
