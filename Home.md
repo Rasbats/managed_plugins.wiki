@@ -2,7 +2,7 @@
 
 This guide should be read alongside the README files in the [ShipDriver repository](https://github.com/Rasbats/ShipDriver_pi).
 
-A simplified guide is available as a !['cheat sheet'](https://github.com/Rasbats/managed_plugins/blob/main/cheatsheet/Managed.Workflow.Cheat.Sheet.pdf).
+A simplified guide is available as a ['cheat sheet'](https://github.com/Rasbats/managed_plugins/blob/main/cheatsheet/Managed.Workflow.Cheat.Sheet.pdf).
 
 ## The overall managed plugin flow
 
