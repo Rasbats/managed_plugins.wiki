@@ -7,7 +7,7 @@ A managed plugin becomes available for an OpenCPN user in the Plugins options di
 In general, plugin code flows like this:
 
   - Source code is stored and eventually tagged and released on Github 
-  - As soon as a change is committed a number of builder services builds the code for around 10 platforms.
+  - As soon as a change is committed a number of builder services build the code for around 10 platforms.
   - The compiled plugins are stored on cloudsmith. Here, they get an url which can be used to download them.
   - The builds also produces [metadata files](https://github.com/Rasbats/managed_plugins/wiki/Metadata-Flow) with plugin data such as name, platform, various info and the download URL.
   - The metadata files are used to create a catalog. This catalog is the underpinning for the list of plugins in the OpenCPN plugin dialog.
