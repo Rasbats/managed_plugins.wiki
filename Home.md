@@ -1,5 +1,7 @@
 ### Managed Plugins for OpenCPN
 
+This guide should be read alongside the README files in the [ShipDriver repository](https://github.com/Rasbats/ShipDriver_pi).
+
 ## The overall managed plugin flow
 
 A managed plugin becomes available for an OpenCPN user in the Plugins options dialog. Here, a number of plugins are available for users so they can just click on a plugin to install it.  The managed plugins workflow is the way a plugin becomes available for users in this UI dialog.
