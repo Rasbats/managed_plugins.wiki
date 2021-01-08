@@ -16,4 +16,4 @@ git commit -m "made a file executable"
 
 git push
 
-This is needed when copying files from ./ci/ from ShipDriver to another plugin that is being upgraded. Windows does not retain the file permissions when this copying is undertaken.
+This is needed when copying files from ./ci/ from ShipDriver to another plugin that is being upgraded. Windows does not retain the file permissions for the copied scripts.
