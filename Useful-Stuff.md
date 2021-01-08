@@ -11,7 +11,9 @@ git push origin --delete $(git tag -l "*v3*")
 Using Git Bash...
 
 git update-index --chmod=+x 'name-of-shell-script'
+
 git commit -m "made a file executable"
+
 git push
 
 This is needed when copying files from ./ci/ from ShipDriver to another plugin that is being upgraded.
