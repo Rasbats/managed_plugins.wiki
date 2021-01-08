@@ -10,7 +10,7 @@ git push origin --delete $(git tag -l "*v3*")
 
 Using Git Bash...
 
-git update-index --chmod=+x 'name-of-shell-script'
+git update-index --chmod=+x 'name-of-shell-script' (e.g. ./ci/generic-build-raspbian-armhf.sh. wildcards are allowed e.g. ./ci/*.sh)
 
 git commit -m "made a file executable"
 
