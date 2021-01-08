@@ -9,6 +9,7 @@ git push origin --delete $(git tag -l "*v3*")
 **2. Windows, changing file permissions:**
 
 Using Git Bash...
+
 git update-index --chmod=+x 'name-of-shell-script'
 git commit -m "made a file executable"
 git push
