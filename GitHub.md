@@ -50,9 +50,13 @@ auto is now a clone of the Beta branch. After the builds the metadata files have
 
 **Checks**
 * Have the environment variables been entered for CircleCI, Travis and Appveyor?
+
 [[CircleCI|CircleCI]]
+
 [[Travis|Travis]]
+
 [[Appveyor|Appveyor]]
+
 * Has a deploy key (with write permissions) been added to your OpenCPN/plugins fork repo?
 * Are the Cloudsmith repos ready to receive your builds?
 
