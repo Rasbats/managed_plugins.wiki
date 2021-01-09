@@ -58,6 +58,9 @@ auto is now a clone of the Beta branch. After the builds the metadata files have
 [[Appveyor|Appveyor]]
 
 * Has a deploy key (with write permissions) been added to your OpenCPN/plugins fork repo?
+
+[[Github|Github]]
+
 * Are the Cloudsmith repos ready to receive your builds?
 
 **Building**
