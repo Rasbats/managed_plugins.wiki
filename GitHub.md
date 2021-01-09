@@ -47,6 +47,8 @@ This new branch auto will be a clone of the master branch. After the builds the 
 
 * Are the Cloudsmith repos ready to receive your builds?
 
+[[Cloudsmith|Cloudsmith]]
+
 **Building**
 
 When the changes have been made to the plugin it is a good idea to make an untagged build. The builds will arrive in the Cloudsmith opencpn/tidefinder-alpha repository. The plugin can be tested for functionality by using the **Import plugin...** button in OpenCPN.
