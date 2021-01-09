@@ -13,11 +13,13 @@ invoked with administrative privileges.
 Subsequent builds should still invoke the file, but it can be done with
 regular permissions.
 
+A batch file has been found useful for modifying source code with Visual Studio 2017. 
+
 ## Debian/Ubuntu
 Install build dependencies using something like:
 
      $ sudo apt install devscripts equivs
-     $ sudo mk-build-deps -ir ci/control
+     $ sudo mk-build-deps -ir build-deps/control
      $ sudo apt-get -q --allow-unauthenticated install -f
 
 ## Flatpak
