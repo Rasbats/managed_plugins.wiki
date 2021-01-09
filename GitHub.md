@@ -15,7 +15,9 @@ The changes to the plugin files have been [[shown here|CodeChange]]. They are pu
 ## plugins
 
 This Rasbats GitHub repo is a fork of opencpn/plugins: [https://github.com/opencpn/plugins](https://github.com/opencpn/plugins).
-Create an 'auto' branch. This branch will receive the plugin metadata files made by the builders. Decide whether you want to add the metadata files to the master catalog or the beta catalog of OpenCPN. If using the master catalog:
+Create an 'auto' branch. This branch of plugins will receive the plugin metadata files made by the builders. 
+
+After the builds decide whether you want to add the metadata files to the master catalog or the beta catalog of OpenCPN. If using the master catalog:
       
 * $ cd plugins
 * $ git checkout -b auto master
