@@ -29,7 +29,7 @@ If you want to push the metadata files for TideFinder into the Beta branch of yo
 * $ git checkout -b auto Beta
 * $ git push origin auto:auto
 
-auto is now a clone of the Beta branch. After the builds have been the metadata files have been added to auto. The auto branch is then merged with the Beta and a pull request made to OpenCPN/plugins. When merged this will result in the metadata files for TideFinder being found in the beta catalog of OpenCPN.
+auto is now a clone of the Beta branch. After the builds the metadata files have been added to auto. The auto branch is then merged with the Beta and a pull request made to OpenCPN/plugins. When merged this will result in the metadata files for TideFinder being found in the beta catalog of OpenCPN.
 
 ## Providing the link to your opencpn/plugins fork
 
