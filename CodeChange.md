@@ -1,6 +1,6 @@
-### Helful techniques
+### Extra techniques that may be useful
 
-[[Link to this|Helpful Stuff]].
+[[Link to this|Useful Stuff]].
 
 ### Source Code Changes
 
