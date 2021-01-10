@@ -1,6 +1,6 @@
 ## Backup
 
-Before making any changes to the master branch make another branch. This will act as a backup of the state of the plugin before moving to the managed workflow.
+Before making any changes to the master branch of your plugin make another branch. This will act as a backup of the state of your plugin before moving to the managed workflow.
 
 Two Rasbats GitHub repos are involved in the managed build.
 * TideFinder_pi
@@ -14,11 +14,11 @@ The changes to the plugin files have been [[shown here|CodeChange]]. They are pu
 
 This Rasbats GitHub repo is a fork of opencpn/plugins: [https://github.com/opencpn/plugins](https://github.com/opencpn/plugins).
 
-* Master catalog builds
+# Master catalog builds
 
 Create an 'auto' branch. By default this is a clone of the master branch. The auto branch of plugins will receive the plugin metadata files made by the builders. After the builds the auto branch is merged with the master to allow a pull request to OpenCPN/plugins. The metadata files for TideFinder are added to the Master catalog.
 
-* Beta catalog builds
+# Beta catalog builds
 
 Delete the auto branch if it exists. Create a new auto branch based on plugins/Beta.
 
@@ -26,6 +26,8 @@ Delete the auto branch if it exists. Create a new auto branch based on plugins/B
 * $ git remote update upstream   (Better safe than sorry)
 * $ git checkout -b auto upstream/Beta   (Create a new auto branch based on Beta)
 * $ git push -f origin auto:auto    (unconditionally overwrite the github branch)
+
+After the builds the auto branch is merged with the Beta to allow a pull request from this branch to OpenCPN/plugins/Beta. The metadata files for TideFinder are added to the Beta catalog.
 
 ## Providing the link to your opencpn/plugins fork
 
