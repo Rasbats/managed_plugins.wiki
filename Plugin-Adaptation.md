@@ -1,5 +1,7 @@
 ### Adapting the legacy plugin
 
+[[Follow this link for extra detail|codechange]]
+
 ## Source Code Changes
 
 Make the following changes to the plugin source code.
