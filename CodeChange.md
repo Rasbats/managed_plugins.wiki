@@ -1,6 +1,6 @@
 ### Extra techniques that may be useful
 
-[[Link to this|Useful Stuff]].
+[[Link to the additional techniques|Useful Stuff]].
 
 ### Source Code Changes
 
