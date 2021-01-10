@@ -3,7 +3,7 @@
 **1. Removing obsolete links from a github repository:**
 
 Note: For Windows Use Git Bash
-
+As an example for removing any tags which include the name 'v3':
 git push origin --delete $(git tag -l "*v3*")
 
 **2. Windows, changing file permissions:**
