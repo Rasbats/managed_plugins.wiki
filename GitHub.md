@@ -10,7 +10,7 @@ Two Rasbats GitHub repos are involved in the managed build.
 
 The changes to the plugin files have been [[shown here|CodeChange]]. They are pushed to the Rasbats GitHub repository.
 
-## Your plugins fork
+## The plugins fork repository
 
 This Rasbats GitHub repo is a fork of opencpn/plugins: [https://github.com/opencpn/plugins](https://github.com/opencpn/plugins).
 
