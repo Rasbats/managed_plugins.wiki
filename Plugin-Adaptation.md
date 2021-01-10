@@ -1,6 +1,6 @@
 ### Adapting the legacy plugin
 
-[[Follow this link for extra detail|codechange]]
+[[Follow this link for extra detail on the source code changes|codechange]]
 
 ## Source Code Changes
 
