@@ -85,6 +85,13 @@ The builders will make commits in your plugins fork auto branch, one for each bu
 
 If you are adding the metadata files from your plugins auto branch to your OpenCPN/plugins fork master branch it goes like this:
 
+This may be needed to sync the master branch:
+
+    * $ git checkout master
+    * $ git rebase upstream/master
+
+Then:
+
     * $ git checkout auto
     * $ git rebase master
     * $ git checkout master
