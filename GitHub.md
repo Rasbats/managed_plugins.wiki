@@ -99,15 +99,15 @@ Then:
 
 A PR (pull request) can then be made from your plugins master branch for updating the master catalog of OpenCPN/plugins.
 
-**beta catalog**
+**Beta catalog**
 
-If you configured for beta metadata files you need:
+If you configured for Beta metadata files you need:
 
     * $ git checkout auto
     * $ git rebase Beta
     * $ git checkout Beta
     * $ git merge --squash auto
 
-The new TideFinder metadata files have been added to your OpenCPN/plugins fork Beta branch. A PR results in updating the beta catalog of OpenCPN/plugins, if it is accepted.
+The new TideFinder metadata files have been added to your OpenCPN/plugins fork Beta branch. A PR results in updating the Beta catalog of OpenCPN/plugins, if it is accepted.
 
 [[Return to the main guide|Alternative Workflow]]
