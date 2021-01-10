@@ -18,6 +18,7 @@ Use the [ShipDriver files/directories](https://github.com/Rasbats/shipdriver_pi)
 # The following directories are copied from ShipDriver to the TideFinder directory:
 
   * .circleci
+  * build-deps
   * ci
   * flatpak (**rename org.opencpn.OpenCPN.Plugin.ShipDriver.yaml as org.opencpn.OpenCPN.Plugin.TideFinder.yaml**)
   * libs
@@ -33,6 +34,7 @@ Use the [ShipDriver files/directories](https://github.com/Rasbats/shipdriver_pi)
   * .travis.yml
   * appveyor.yml
   * CI.md
+  * config.h.in
   * COPYING
   * DEPENDENCIES.md
   * README-git.md
