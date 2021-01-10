@@ -14,11 +14,11 @@ The changes to the plugin files have been [[shown here|CodeChange]]. They are pu
 
 This Rasbats GitHub repo is a fork of opencpn/plugins: [https://github.com/opencpn/plugins](https://github.com/opencpn/plugins).
 
-# Master catalog builds
+### Master catalog builds
 
 Create an 'auto' branch. By default this is a clone of the master branch. The auto branch of plugins will receive the plugin metadata files made by the builders. After the builds the auto branch is merged with the master to allow a pull request to OpenCPN/plugins. The metadata files for TideFinder are added to the Master catalog.
 
-# Beta catalog builds
+### Beta catalog builds
 
 Delete the auto branch if it exists. Create a new auto branch based on plugins/Beta.
 
