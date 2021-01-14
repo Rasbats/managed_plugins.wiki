@@ -19,3 +19,24 @@ git commit -m "made a file executable"
 git push
 
 This is needed when copying files from ./ci/ from ShipDriver to another plugin that is being upgraded. Windows does not retain the file permissions for the copied scripts.
+
+**3. Using wxMemoryDC:**
+
+    `wxMemoryDC mdc(wxNullBitmap);
+    mdc.SetFont( *pTCFont);
+
+    int w, h;
+    mdc.GetTextExtent(labels, &w, &h);
+
+    int label_offset = 10;   
+
+    wxBitmap bm(w +  label_offset*2, h + 1);
+    mdc.SelectObject(bm);
+    mdc.Clear();
+
+    wxPen penText(m_text_color);
+    mdc.SetPen(penText);
+
+    mdc.SetBrush(*wxTRANSPARENT_BRUSH);
+    mdc.SetTextForeground(m_text_color);
+    mdc.SetTextBackground(wxTRANSPARENT);`
