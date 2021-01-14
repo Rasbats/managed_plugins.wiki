@@ -39,4 +39,4 @@ This is needed when copying files from ./ci/ from ShipDriver to another plugin t
 
     mdc.SetBrush(*wxTRANSPARENT_BRUSH);
     mdc.SetTextForeground(m_text_color);
-    mdc.SetTextBackground(wxTRANSPARENT);`
+    //mdc.SetTextBackground(wxTRANSPARENT);`  ******* Removed this line to get openGL working in otcurrent_pi
