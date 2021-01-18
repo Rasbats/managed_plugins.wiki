@@ -42,4 +42,4 @@ Environment variables are added to appveyor, circleci and travis. Changes are ne
 
 **[[Local Build|Local-Build]]**
 
-A local build of the plug can be carried out using the tools described.
+A local build of the plug can be carried out using the tools described on this page.
