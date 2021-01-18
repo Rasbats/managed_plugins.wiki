@@ -40,3 +40,6 @@ For this guide the plugin [[TideFinder_pi|https://github.com/Rasbats/TideFinder_
 
 Environment variables are added to appveyor, circleci and travis. Changes are needed for the GitHub TideFinder and Plugins repositories.
 
+**[[LocalBuild|Local-Build]]**
+
+A local build of the plug can be carried out using the tools described.
