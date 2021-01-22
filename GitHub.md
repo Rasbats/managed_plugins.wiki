@@ -96,6 +96,8 @@ Then:
     * $ git rebase master
     * $ git checkout master
     * $ git merge --squash auto
+    * $ git commit
+    * $ git push
 
 A PR (pull request) can then be made from your plugins master branch for updating the master catalog of OpenCPN/plugins.
 
@@ -107,6 +109,8 @@ If you configured for Beta metadata files you need:
     * $ git rebase Beta
     * $ git checkout Beta
     * $ git merge --squash auto
+    * $ git commit
+    * $ git push
 
 The new TideFinder metadata files have been added to your OpenCPN/plugins fork Beta branch. A PR results in updating the Beta catalog of OpenCPN/plugins, if it is accepted.
 
