@@ -30,5 +30,5 @@ Mike Rossiter, who developed the ShipDriver and TideFinder plugins, assisted by 
 
 [[Alternative Workflow for Managed Plugins|Alternative-Workflow|]]
 
-[[A note on Plugin Dependencies|Plugin-Dependencies]]
+[[A Note on Plugin Dependencies|Plugin-Dependencies]]
 
