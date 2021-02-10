@@ -19,15 +19,15 @@ To enable this support:
 
   - Run the script *plugin-base/ci/new-credentials* in your plugin repo.
     Script will ask for your ssh url to your clone of OPenCPN/plugins and a
-    secret password.
+    secret password [(screenshot)](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
   - Dont forget the password...
   - Register the new public key (displayed by new-credentials) as a deployment
     key with write permissions (Allow write access) on your github fork of
     OpenCPN/plugins, in Settings | Deploy Keys
 
-![10.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/10.deploy.key.jpg)
+    [screenshot 1](https://github.com/Rasbats/managed/blob/main/images/github/10.deploy.key.jpg)
 
-![9.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/9.deploy.key.jpg)
+    [screenshot 2](https://github.com/Rasbats/managed/blob/main/images/github/9.deploy.key.jpg)
 
   - Script will create an encrypted private + a public key in the *ci*
     directory. Commit and push these:
