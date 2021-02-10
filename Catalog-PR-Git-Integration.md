@@ -1,5 +1,3 @@
-## Experimental Metadata Git Push  README
-
 Shipdriver-based plugins has experimental support for pushing metadata to a 
 remote git repository. The goal is to make the process for creating pull requests
 against [OpenCPN/plugins](https://github.com/opencpn/plugins) simpler.
