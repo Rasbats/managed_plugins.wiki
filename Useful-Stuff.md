@@ -49,7 +49,10 @@ Using git instead of a plain copy keeps the history which otherwise is lost. It 
     $ git remote update shipdriver
     $ git checkout shipdriver/master cmake
     $ git diff --staged     # check the staged changes
-    $ git commit -am "Import cmake/ directory from shipdriver"
+    $ git commit -m "Import cmake/ directory from shipdriver"
 
-On Windows, this can be done in a plain cmd window, no bash is required. Of course, this is not limited to the cmake directory, all common stuff from shipdriver can be imported this way.
+On Windows, this can be done in a plain cmd window, no bash is required. Of course, this is not limited to the cmake directory, all common stuff from shipdriver can be imported this way. After initial setup above, more directories or files can be copied just using
+
+    $ git checkout shipdriver/master ci .circleci
+    $ git commit -m "Import ci/ and .circleci directories from shipdriver"
 
