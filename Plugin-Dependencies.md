@@ -8,7 +8,8 @@ Plugins must not depend on external packages like Linux .deb or MacOS homebrew p
 
 - Bundle the dynamic library. By default. linux has an RPATH which points to both the plugin directory and it's parent. This means that a library .so file bundled in any of these locations will be used by the plugin.
 
-The photolayer_pi plugin contains examples on all these strategies. The proj and libgeotiff libs are rebuilt from sources. The libtiff library is bundled on Debian and linked statically on MacOS. The "rebuild from source" is done in libs/geotiff and the flatpak yaml manifest.
+The [photolayer_pi](https://github.com/Rasbats/photolayer_pi) plugin contains examples on all
+these strategies. The proj and libgeotiff libs are rebuilt from sources. The libtiff library is bundled on Debian and linked statically on MacOS. The "rebuild from source" is done in libs/geotiff and the flatpak yaml manifest.
 
 To check the dependencies of a plugin there are the _otool -L_ (MacOS),  _ldd_ (Linux) and  _dumpbin_ (Windows) tools which lists the runtime dependencies of a plugin. By default, these are run on all plugin builds besides flatpak. The MacOS and Windows output is relatively easy to read while the Linux ldd output probably is too messy for regular checks. It might be useful when debugging though.
 
