@@ -18,7 +18,7 @@ To enable this support:
         $ git push origin auto:auto
 
   - Run the script *plugin-base/ci/new-credentials* in your plugin repo.
-    Script will ask for your ssh url to your clone of OPenCPN/plugins and a
+    Script will ask for your ssh url to your clone of OpenCPN/plugins and a
     secret password [(screenshot)](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
   - Dont forget the password...
   - Register the new public key (displayed by new-credentials) as a deployment
