@@ -18,8 +18,8 @@ To enable this support:
         $ git push origin auto:auto
 
   - Run the script *plugin-base/ci/new-credentials* in your plugin repo.
-    Script will ask for your ssh url to your plugins repo and a secret
-    password.
+    Script will ask for your ssh url to your clone of OPenCPN/plugins and a
+    secret password.
   - Dont forget the password...
   - Register the new public key (displayed by new-credentials) as a deployment
     key with write permissions (Allow write access) on your github fork of
