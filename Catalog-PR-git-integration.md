@@ -75,6 +75,17 @@ of the key wasn't encrypted.
 That said, given the context this should be reasonably safe. At least, a separate
 ssh key is used for this purpose, a key which could be easily revoked.
 
+### Beta catalog builds
+
+Delete the auto branch if it exists. Create a new auto branch based on plugins/Beta:
+
+    $ git branch -D auto                   # Drop the auto branch completely
+    $ git remote update upstream           # Better safe than sorry
+    $ git checkout -b auto upstream/Beta   # Create a new auto branch based on Beta
+    $ git push -f origin auto:auto         # Unconditionally overwrite the github branch
+
+After the builds the auto branch is merged with the Beta to allow a pull request from this branch to OpenCPN/plugins/Beta. The metadata files for the plugin are added to the Beta catalog.
+
 
 ### Bugs:
 
