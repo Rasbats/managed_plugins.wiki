@@ -23,7 +23,25 @@ Install build dependencies using something like:
      $ sudo apt-get -q --allow-unauthenticated install -f
 
 ## Flatpak
-Install runtime and opencpn as described in flatpak/README.md
+
+  - Install flatpak and flatpak-builder as described in https://flatpak.org/
+  - Install the opencpn  flatpak package using latest official version on
+    flathub:
+
+
+          $ flatpak install --user flathub org.opencpn.OpenCPN
+
+    Or use the provisionary beta repo at fedorapeople.org (mirrors master):
+
+          $ flatpak install --user \
+              https://opencpn.duckdns.org/opencpn/opencpn.flatpakref
+
+  - The shipdriver flatpak plugin can now be built and installed using
+
+        $ cd build
+        $ cmake ..
+        $ make flatpak
+
 
 ## MacOS
 Use the ci script, which just installs the build deps and configures
