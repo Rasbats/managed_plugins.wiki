@@ -10,7 +10,7 @@ OpenCPN/plugins without further actions.
 
 To enable this support:
   - Make sure you have a clone of https://github.com/OpenCPN/plugins.git
-    on github.
+    on Github.
   - Create a branch called *auto* in this clone, something like:
 
         $ cd plugins
@@ -20,9 +20,9 @@ To enable this support:
   - Run the script *ci/new-credentials* in your plugin repo (the real plugin, not the OpenCPN/plugins clone).
     Script will ask for your ssh url to your clone of OpenCPN/plugins and a
     secret password [screenshot](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
-  - Dont forget the password...
+  - Don't forget the password...
   - Register the new public key (displayed by new-credentials) as a deployment
-    key with write permissions (Allow write access) on your github fork of
+    key with write permissions (Allow write access) on your Github fork of
     OpenCPN/plugins, in Settings | Deploy Keys
 
     [screenshot 1](https://github.com/Rasbats/managed/blob/main/images/github/10.deploy.key.jpg)
@@ -36,16 +36,16 @@ To enable this support:
         $ git commit -m "Add git deployment key."
         $ git push origin master:master
 
-   - Set environment variables in all builders e. g., circleci and appveyor:
+   - Set environment variables in all builders e. g., Circleci, Travis and Appveyor:
       + GIT_KEY_PASSWORD:  Password entered to new-credentials.
       + GIT_REPO: The ssh-based url to your OpenCPN/plugins clone, the same as
         entered to new-credentials.
 
 When the build is run, the git-push part will
 
-  - Clone your plugins repository
+  - Clone your clone of the OpenCPN/plugins repository
   - Add the new metadata file
-  - Commit and push the change to the auto branch in your repo.
+  - Commit and push the change to the auto branch in your clone.
 
 By default the changes are pushed to the 'auto' branch. The branch name can be
 tweaked using the GIT\_BRANCH environment variable in the builder.
