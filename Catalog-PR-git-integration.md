@@ -22,8 +22,13 @@ To enable this support:
     password.
   - Dont forget the password...
   - Register the new public key (displayed by new-credentials) as a deployment
-    key with write permissions on your github plugins repo
-    (in *Settings | Deploy keys*)
+    key with write permissions (Allow write access) on your github fork of
+    OpenCPN/plugins, in Settings | Deploy Keys
+
+![10.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/10.deploy.key.jpg)
+
+![9.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/9.deploy.key.jpg)
+
   - Script will create an encrypted private + a public key in the *ci*
     directory. Commit and push these:
 
