@@ -40,3 +40,16 @@ This is needed when copying files from ./ci/ from ShipDriver to another plugin t
     mdc.SetBrush(*wxTRANSPARENT_BRUSH);
     mdc.SetTextForeground(m_text_color);
     //mdc.SetTextBackground(wxTRANSPARENT);`  ******* Removed this line to get openGL working in otcurrent_pi
+
+**4. Copy files from shipdriver using Git**
+
+Using git instead of a plain copy keeps the history which otherwise is lost. It also fixes the executable permissions otherwise needing special treatment on windows, see above. In the destination plugin which is to receive files from shipdriver do something like:
+
+    $ git remote add shipdriver https://github.com/Rasbats/shipdriver_pi.git
+    $ git remote update shipdriver
+    $ git checkout shipdriver/master cmake
+    $ git diff --staged     # check the staged changes
+    $ git commit -am "Import cmake/ directory from shipdriver"
+
+On Windows, this can be done in a plain cmd window, no bash is required. Of course, this is not limited to the cmake directory, all common stuff from shipdriver can be imported this way.
+
