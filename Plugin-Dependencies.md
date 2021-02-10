@@ -4,7 +4,7 @@ Plugins must not depend on external packages like Linux .deb or MacOS homebrew p
 
 - Rebuild from source. This is the only option in the flatpak case. OTOH, the flatpak runtime is quite large and contains a lot of common libraries.
 
-- Link statically. Preliminary findings are that this works on MacOS but not in Debian; Debian static libs seems to be compiled without -fPIC which means the they cannot be linked into a shared library. YMMV.
+- Link statically. Preliminary findings are that this works on MacOS but not in Debian; Debian static libs seems to be compiled without -fPIC which means that they cannot be linked into a shared library. YMMV.
 
 - Bundle the dynamic library. By default. linux has an RPATH which points to both the plugin directory and it's parent. This means that a library .so file bundled in any of these locations will be used by the plugin.
 
