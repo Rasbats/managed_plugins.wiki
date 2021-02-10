@@ -38,7 +38,7 @@ To enable this support:
 
    - Set environment variables in all builders e. g., circleci and appveyor:
       + GIT_KEY_PASSWORD:  Password entered to new-credentials.
-      + GIT_REPO: The ssh-based url to your plugins repository, the same as
+      + GIT_REPO: The ssh-based url to your OpenCPN/plugins clone, the same as
         entered to new-credentials.
 
 When the build is run, the git-push part will
