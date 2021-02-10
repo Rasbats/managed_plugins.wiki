@@ -4,8 +4,8 @@ Shipdriver-based plugins has experimental support for pushing metadata to a
 remote git repository. The goal is to make the process for creating pull requests
 against [OpenCPN/plugins](https://github.com/opencpn/plugins) simpler.
 
-When enabled, all metadata files are replicated to a remote plugins repo
-defined by the user. This repo can be used to make a PR against
+When enabled, all metadata files are replicated to a clone of OpenCPN/plugins 
+defined by the user. This clone can be used to make a PR against
 OpenCPN/plugins without further actions.
 
 To enable this support:
