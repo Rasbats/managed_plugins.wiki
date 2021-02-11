@@ -13,7 +13,7 @@ The catalog is maintained in the [plugins project](https://github.com/opencpn/pl
 * Add and commit the new metadata files.
 * Make a pull request against the plugins project.
 
-The flow is supported by the git-based workflow described in 
-[git catalog push page](https://github.com/Rasbats/managed_plugins/wiki/Catalog-PR-git-integration)
+The flow is supported by the git-based workflow described in the
+[[git catalog push page|OpenCPN-Plugins-Catalog-and-Github-Integration]]
 
 [[Return to the home page|Alternative Workflow]]
