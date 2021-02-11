@@ -3,7 +3,7 @@ remote git repository. The goal is to make the process for creating pull request
 against [OpenCPN/plugins](https://github.com/opencpn/plugins) simpler.
 
 When enabled, all metadata files are replicated to a fork of OpenCPN/plugins 
-defined by the user. This fork can be used to make a PR against
+set up by the user. This fork can be used to make a PR against
 OpenCPN/plugins without further actions.
 
 To enable this support:
