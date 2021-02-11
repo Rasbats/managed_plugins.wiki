@@ -13,10 +13,7 @@ The changes to the plugin files have been [[shown here|CodeChange]]. They are pu
 ## The OpenCPN/plugins fork repository
 
 This Rasbats GitHub repo is a fork of OpenCPN/plugins: [https://github.com/opencpn/plugins](https://github.com/opencpn/plugins).
-
-## Prepare your plugin repository
-
-The preparations are shown [[here|OpenCPN-Plugins-Catalog-and-Github-Integration]].
+The preparations for this repository are shown [[here|OpenCPN-Plugins-Catalog-and-Github-Integration]].
 
 ## Building the plugin
 
