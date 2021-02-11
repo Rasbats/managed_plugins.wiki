@@ -35,7 +35,12 @@ Delete the auto branch if it exists. Create a new auto branch based on plugins/B
 ![1.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
 
 *  Dont forget the password...
-*  The script will create an encrypted private + a public key in the *ci* directory. Commit and push these to Github TideFinder.
+*  The script will create an encrypted private + a public key in the *ci* directory. Commit and push these to Github TideFinder:
+
+        $ git add ci/*.enc ci/*.pub
+        $ git commit -m "Add git deployment key."
+        $ git push origin master:master
+
 *  Register the new public key (displayed by new-credentials) as a deployment key with write permissions (Allow write access) on your github OpenCPN plugins fork repo (in Settings | Deploy keys)
 
 ![10.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/10.deploy.key.jpg)
@@ -49,16 +54,6 @@ After the builds the auto branch is merged with the Beta to allow a pull request
         $ git checkout -b auto master
         $ git push origin auto:auto
 
-
-
-  
-
-  - Script will create an encrypted private + a public key in the *ci*
-    directory. Commit and push these:
-
-        $ git add ci/*.enc ci/*.pub
-        $ git commit -m "Add git deployment key."
-        $ git push origin master:master
 
    - Set environment variables in all builders e. g., Circleci, Travis and Appveyor:
       + GIT_KEY_PASSWORD:  Password entered to new-credentials.
