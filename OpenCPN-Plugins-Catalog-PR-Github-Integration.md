@@ -60,13 +60,13 @@ of the key wasn't encrypted.
 That said, given the context this should be reasonably safe. At least, a separate
 ssh key is used for this purpose, a key which could be easily revoked.
 
+## After the build
 
+When the builders are run, the git-push part will
 
-When the build is run, the git-push part will
-
-  - Clone your clone of the OpenCPN/plugins repository
+  - Make a clone of your clone of the OpenCPN/plugins repository
   - Add the new metadata file
-  - Commit and push the change to the auto branch in your clone.
+  - Commit and push the change to the auto branch in your clone
 
 By default the changes are pushed to the 'auto' branch. The branch name can be
 tweaked using the GIT\_BRANCH environment variable in the builder.
@@ -99,7 +99,6 @@ The rebase operation should not be strictly necessary, but will pick up
 possible errors if the metadata has been changed by other means. The --squash
 option lumps the too many commits in the auto branch (one for each build) to
 a single one, keeping the master branch tidy.
-
 
 A PR (pull request) can then be made from your plugins master branch for updating the master catalog of OpenCPN/plugins.
 
