@@ -26,7 +26,7 @@ Delete the auto branch if it exists. Create a new auto branch based on plugins/B
 
 After the builds the auto branch is merged with the Beta to allow a pull request from this branch to OpenCPN/plugins/Beta. The metadata files for TideFinder are then added to the Beta catalog.
 
-## Providing the link to your opencpn/plugins fork
+## Providing the link to your OpenCPN/plugins fork
 
  Run the script *ci/new-credentials* in the TideFinder repo. The script will ask for the ssh url to your plugins fork repo and a secret password.
 ![1.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
