@@ -51,17 +51,7 @@ After the builds the auto branch is merged with the Beta to allow a pull request
 
 
 
-  - Run the script *ci/new-credentials* in your plugin repo (the real plugin, not the OpenCPN/plugins clone).
-    Script will ask for your ssh url to your clone of OpenCPN/plugins and a
-    secret password [screenshot](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
-  - Don't forget the password...
-  - Register the new public key (displayed by new-credentials) as a deployment
-    key with write permissions (Allow write access) on your Github fork of
-    OpenCPN/plugins, in Settings | Deploy Keys
-
-    [screenshot 1](https://github.com/Rasbats/managed/blob/main/images/github/10.deploy.key.jpg)
-
-    [screenshot 2](https://github.com/Rasbats/managed/blob/main/images/github/9.deploy.key.jpg)
+  
 
   - Script will create an encrypted private + a public key in the *ci*
     directory. Commit and push these:
