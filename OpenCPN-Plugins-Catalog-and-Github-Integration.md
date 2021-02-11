@@ -83,18 +83,18 @@ If you are adding the metadata files from your plugins auto branch to your OpenC
 
 This may be needed to sync the master branch:
 
-    * $ git remote update upstream
-    * $ git checkout master
-    * $ git rebase upstream/master
+    $ git remote update upstream
+    $ git checkout master
+    $ git rebase upstream/master
 
 Then:
 
-    * $ git checkout auto
-    * $ git rebase master
-    * $ git checkout master
-    * $ git merge --squash auto
-    * $ git commit
-    * $ git push
+    $ git checkout auto
+    $ git rebase master
+    $ git checkout master
+    $ git merge --squash auto
+    $ git commit
+    $ git push
 
 The rebase operation should not be strictly necessary, but will pick up
 possible errors if the metadata has been changed by other means. The --squash
@@ -107,12 +107,12 @@ A PR (pull request) can then be made from your plugins master branch for updatin
 
 If you configured for Beta metadata files you need:
 
-    * $ git checkout auto
-    * $ git rebase Beta
-    * $ git checkout Beta
-    * $ git merge --squash auto
-    * $ git commit
-    * $ git push
+    $ git checkout auto
+    $ git rebase Beta
+    $ git checkout Beta
+    $ git merge --squash auto
+    $ git commit
+    $ git push
 
 The new TideFinder metadata files have been added to your OpenCPN/plugins fork Beta branch. A PR results in updating the Beta catalog of OpenCPN/plugins, if it is accepted.
 
