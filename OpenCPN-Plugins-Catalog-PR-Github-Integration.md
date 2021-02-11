@@ -7,9 +7,9 @@ defined by the user. This clone can be used to make a PR against
 OpenCPN/plugins without further actions.
 
 To enable this support:
-  - Make sure you have a clone of https://github.com/OpenCPN/plugins.git
+  - Make sure you have a fork of https://github.com/OpenCPN/plugins.git
     on Github.
-  - Create a branch called *auto* in this clone.
+  - Create a branch called *auto* in this fork.
 
 ## Master catalog builds
 
