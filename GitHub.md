@@ -3,8 +3,8 @@
 Before making any changes to the master branch of your plugin make another branch. This will act as a backup of the state of your plugin before moving to the managed workflow.
 
 Two Rasbats GitHub repos are involved in the managed build.
-* TideFinder_pi
-* plugins
+* TideFinder_pi (your plugin)
+* plugins (fork of OpenCPN/plugins)
 
 ## TideFinder_pi
 
