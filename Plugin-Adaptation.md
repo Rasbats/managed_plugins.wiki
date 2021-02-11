@@ -35,11 +35,8 @@ Use the [ShipDriver files/directories](https://github.com/Rasbats/shipdriver_pi)
   * .cmake-format.yaml
   * .travis.yml
   * appveyor.yml
-  * CI.md
   * config.h.in
   * COPYING
-  * DEPENDENCIES.md
-  * README-git.md
   * shipdriver-plugin.xml.in  (**rename as TideFinder-plugin.xml.in**)
 
 ## Files to edit
