@@ -84,6 +84,7 @@ If you are adding the metadata files from your plugins auto branch to your OpenC
 
 This may be needed to sync the master branch:
 
+    * $ git remote update upstream
     * $ git checkout master
     * $ git rebase upstream/master
 
