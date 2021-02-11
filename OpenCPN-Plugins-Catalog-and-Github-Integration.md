@@ -64,9 +64,9 @@ ssh key is used for this purpose, a key which could be easily revoked.
 
 When the builders are run, the git-push part will
 
-  - Make a clone of your clone of the OpenCPN/plugins repository
+  - Make a clone of your fork of the OpenCPN/plugins repository
   - Add the new metadata file
-  - Commit and push the change to the auto branch in your clone
+  - Commit and push the change to the auto branch in your fork
 
 By default the changes are pushed to the 'auto' branch. The branch name can be
 tweaked using the GIT\_BRANCH environment variable in the builder.
@@ -75,7 +75,7 @@ tweaked using the GIT\_BRANCH environment variable in the builder.
 
 Before making the pull request to OpenCPN/plugins make sure your fork of this is up to date. [This guide](https://rick.cogley.info/post/update-your-forked-repository-directly-on-github/) has been found useful.
 
-The builders will make commits in your plugins fork auto branch, one for each build. These commits are the metadata files which work with the plugin installer of the main OpenCPN program. In beta and production mode they become part of the beta and master catalogs of plugins in OpenCPN.
+The builders have made commits in your plugins fork auto branch, one for each build. These commits are the metadata files which work with the plugin installer of the main OpenCPN program. In beta and production mode they become part of the beta and master catalogs of plugins in OpenCPN.
 
 ## Master catalog
 
