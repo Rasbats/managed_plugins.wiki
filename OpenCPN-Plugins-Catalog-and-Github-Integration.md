@@ -119,3 +119,5 @@ The new TideFinder metadata files have been added to your OpenCPN/plugins fork B
 ### Bugs:
 
 Probably plenty.
+
+[[Return to the main guide|Alternative Workflow]]
