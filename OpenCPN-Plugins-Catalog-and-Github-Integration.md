@@ -28,6 +28,7 @@ To enable this support:
 
   - Run the script *ci/new-credentials* in the TideFinder repo. The script will ask for the ssh url to
     your plugins fork repo and a secret password. The ssh url can be found in the Github UI:
+
     ![1.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
 
   - Dont forget the password...
@@ -39,9 +40,11 @@ To enable this support:
         $ git push origin master:master
 
   - Register the new public key (displayed by new-credentials) as a deployment key with write permissions 
-    (Allow write access) on your github OpenCPN plugins fork repo (in Settings | Deploy keys)
+    (Allow write access) on your github OpenCPN plugins fork repo (in Settings | Deploy keys):
 
     [10.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/10.deploy.key.jpg)
+
+    After adding the key things should look like:
 
     ![9.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/9.deploy.key.jpg)
 
