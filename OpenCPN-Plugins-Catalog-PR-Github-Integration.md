@@ -9,12 +9,13 @@ OpenCPN/plugins without further actions.
 To enable this support:
   - Make sure you have a clone of https://github.com/OpenCPN/plugins.git
     on Github.
-  - Create a branch called *auto* in this clone, something like:
+  - Create a branch called *auto* in this clone.
 
-Master catalog builds
+## Master catalog builds
 
 Create an 'auto' branch. By default this is a clone of the master branch. The auto branch of plugins will receive the plugin metadata files made by the builders. After the builds the auto branch is merged with the master to allow a pull request to OpenCPN/plugins. The metadata files for TideFinder are added to the Master catalog.
-Beta catalog builds
+
+## Beta catalog builds
 
 Delete the auto branch if it exists. Create a new auto branch based on plugins/Beta:
 
