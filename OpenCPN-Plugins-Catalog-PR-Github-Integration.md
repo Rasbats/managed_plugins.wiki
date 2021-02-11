@@ -11,6 +11,20 @@ To enable this support:
     on Github.
   - Create a branch called *auto* in this clone, something like:
 
+Master catalog builds
+
+Create an 'auto' branch. By default this is a clone of the master branch. The auto branch of plugins will receive the plugin metadata files made by the builders. After the builds the auto branch is merged with the master to allow a pull request to OpenCPN/plugins. The metadata files for TideFinder are added to the Master catalog.
+Beta catalog builds
+
+Delete the auto branch if it exists. Create a new auto branch based on plugins/Beta:
+
+$ git branch -D auto    (drop the auto branch completely)
+$ git remote update upstream   (Better safe than sorry)
+$ git checkout -b auto upstream/Beta   (Create a new auto branch based on Beta)
+$ git push -f origin auto:auto    (unconditionally overwrite the github branch)
+
+After the builds the auto branch is merged with the Beta to allow a pull request from this branch to OpenCPN/plugins/Beta. The metadata files for TideFinder are added to the Beta catalog.
+
         $ cd plugins
         $ git checkout -b auto master
         $ git push origin auto:auto
