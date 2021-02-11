@@ -50,15 +50,6 @@ To enable this support:
       + GIT_REPO: The ssh-based url to your OpenCPN/plugins clone, the same as
         entered to new-credentials.
 
-### Security
-
-The private ssh key created by new-credentials is encrypted using a standard DES
-alghorithm. There is probably some room to crack this given the fact that part of
-ciphertext is known. The encryption would be stronger if the header and trailer
-of the key wasn't encrypted.
-
-That said, given the context this should be reasonably safe. At least, a separate
-ssh key is used for this purpose, a key which could be easily revoked.
 
 ## After the build
 
@@ -116,7 +107,18 @@ If you configured for Beta metadata files you need:
 
 The new TideFinder metadata files have been added to your OpenCPN/plugins fork Beta branch. A PR results in updating the Beta catalog of OpenCPN/plugins, if it is accepted.
 
-### Bugs:
+## Security
+
+The private ssh key created by new-credentials is encrypted using a standard DES
+alghorithm. There is probably some room to crack this given the fact that part of
+ciphertext is known. The encryption would be stronger if the header and trailer
+of the key wasn't encrypted.
+
+That said, given the context this should be reasonably safe. At least, a separate
+ssh key is used for this purpose, a key which could be easily revoked.
+
+
+## Bugs
 
 Probably plenty.
 
