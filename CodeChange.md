@@ -9,9 +9,13 @@
   * The plugin api reference is changed from opencpn_plugin_110 to opencpn_plugin_116
 
 
-## Change needed for the managed process
+## Changes needed for the managed process
 
   * GetPluginDataDir is used instead of *GetpSharedDataLocation()
+  * The plugin version (major/minor) are taken from the version number in CMakeLists.txt. The link is made by adding the include
+    `#include config.h` to the main plugin src file. 
+  * The OpenCPN API version also comes from CMakeLists.txt. The functions `GetAPIVersionMajor()` and `GetAPIVersionMinor()` are edited 
+    accordingly.
 
 
 ## Addition for MacOSX
