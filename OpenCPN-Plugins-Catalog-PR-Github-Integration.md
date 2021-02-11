@@ -19,10 +19,7 @@ Create an 'auto' branch. By default this is a clone of the master branch. The au
 
 Delete the auto branch if it exists. Create a new auto branch based on plugins/Beta:
 
-$ git branch -D auto    (drop the auto branch completely)
-$ git remote update upstream   (Better safe than sorry)
-$ git checkout -b auto upstream/Beta   (Create a new auto branch based on Beta)
-$ git push -f origin auto:auto    (unconditionally overwrite the github branch)
+
 
 ## Providing the link to your opencpn/plugins fork
 
