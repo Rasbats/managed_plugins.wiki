@@ -16,14 +16,10 @@ This Rasbats GitHub repo is a fork of OpenCPN/plugins: [https://github.com/openc
 
 The preparations for this repository are shown [[here|OpenCPN-Plugins-Catalog-and-Github-Integration]].
 
-### Environment variables for the builders
-
-[[Environment Variables | https://github.com/Rasbats/managed_plugins/wiki/OpenCPN-Plugins-Catalog-and-Github-Integration#environment-variables]]
-
 ## Building the plugin
 
 **Checks**
-* Have the environment variables been entered for CircleCI, Travis and Appveyor?
+* Have the environment variables been entered for CircleCI, Travis and Appveyor? [[Environment Variables | https://github.com/Rasbats/managed_plugins/wiki/OpenCPN-Plugins-Catalog-and-Github-Integration#environment-variables]]
 
 [[CircleCI|CircleCI]]
 
