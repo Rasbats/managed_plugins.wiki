@@ -32,8 +32,7 @@ The preparations for this repository are shown [[here|OpenCPN-Plugins-Catalog-an
 [[Appveyor|Appveyor]]
 
 * Has a deploy key (with write permissions) been added to your OpenCPN/plugins fork repo?
-
-[[Github|Github]]
+[[Github deploy key|OpenCPN-Plugins-Catalog-and-Github-Integration]]
 
 * Are the Cloudsmith repos ready to receive your builds?
 
