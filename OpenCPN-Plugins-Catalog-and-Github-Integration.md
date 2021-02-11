@@ -11,42 +11,41 @@ To enable this support:
     on Github.
   - Create a branch called *auto* in this fork.
 
-## Master catalog builds
+      + For builds targeting the **master catalog**: drop possible existing auto branch and create
+        a new on top of master:
+  
+            $ git branch -D auto                    # if it exists, ignore possible error messages
+            $ git remote update upstream            # Pick up latest version of upstream
+            $ git checkout -b auto upstream/master  # Create new branch on top of master:
+            $ git push -f origin auto:auto          # push to clone, overwrite old branch.
 
-Create an 'auto' branch. By default this is a clone of the master branch. The auto branch of plugins will receive the plugin metadata files made by the builders. After the builds the auto branch is merged with the master to allow a pull request to OpenCPN/plugins. The metadata files for TideFinder are added to the Master catalog.
+      + Builds targeting the **beta catalog** is handled in a similar way:
+ 
+            $ git branch -D auto                    # Drop the auto branch completely)
+            $ git remote update upstream            # Better safe than sorry)
+            $ git checkout -b auto upstream/Beta    # Create a new auto branch based on Beta)
+            $ git push -f origin auto:auto          # Unconditionally overwrite the github branch
 
-## Beta catalog builds
+  - Run the script *ci/new-credentials* in the TideFinder repo. The script will ask for the ssh url to
+    your plugins fork repo and a secret password. The ssh url can be found in the Github UI:
+    ![1.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
 
-Delete the auto branch if it exists. Create a new auto branch based on plugins/Beta:
-
-    $ git branch -D auto    (drop the auto branch completely)
-    $ git remote update upstream   (Better safe than sorry)
-    $ git checkout -b auto upstream/Beta   (Create a new auto branch based on Beta)
-    $ git push -f origin auto:auto    (unconditionally overwrite the github branch)
-
-After the builds the auto branch is merged with the Beta to allow a pull request from this branch to OpenCPN/plugins/Beta. The metadata files for TideFinder are then added to the Beta catalog.
-
-## Providing the link to your OpenCPN/plugins fork
-
- Run the script *ci/new-credentials* in the TideFinder repo. The script will ask for the ssh url to your plugins fork repo and a secret password.
-![1.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
-
-*  Dont forget the password...
-*  The script will create an encrypted private + a public key in the *ci* directory. Commit and push these to Github TideFinder:
+  - Dont forget the password...
+  - The script will create an encrypted private + a public key in the *ci* directory. Commit and push
+    these to Github TideFinder:
 
         $ git add ci/*.enc ci/*.pub
         $ git commit -m "Add git deployment key."
         $ git push origin master:master
 
-*  Register the new public key (displayed by new-credentials) as a deployment key with write permissions (Allow write access) on your github OpenCPN plugins fork repo (in Settings | Deploy keys)
+  - Register the new public key (displayed by new-credentials) as a deployment key with write permissions 
+    (Allow write access) on your github OpenCPN plugins fork repo (in Settings | Deploy keys)
 
-![10.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/10.deploy.key.jpg)
+    [10.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/10.deploy.key.jpg)
 
-![9.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/9.deploy.key.jpg)
+    ![9.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/9.deploy.key.jpg)
 
-## Environment Variables
-
-   - Set environment variables in all builders e. g., Circleci, Travis and Appveyor:
+  - Set environment variables in all builders e. g., Circleci, Travis and Appveyor:
       + GIT_KEY_PASSWORD:  Password entered to new-credentials.
       + GIT_REPO: The ssh-based url to your OpenCPN/plugins clone, the same as
         entered to new-credentials.
