@@ -35,7 +35,8 @@ The Environment Variables should be similar to this.
 
 So far none of the pushes to the GitHub TideFinder repo have been tagged. We will continue like this as we test the build.
 
-`# -------- Options ----------
+```
+# -------- Options ----------
 
 set(OCPN_TEST_REPO
     "opencpn/tidefinder-alpha"
@@ -50,8 +51,8 @@ set(OCPN_RELEASE_REPO
     "opencpn/tidefinder-prod"
     CACHE STRING 
     "Default repository for tagged builds not matching 'beta'"
-)`
-
+)
+```
 Make a small non-important change to one of the files and push to the GitHub TideFinder repo.
 
 ## Now check the Cloud services for errors
