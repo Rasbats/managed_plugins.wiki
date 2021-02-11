@@ -71,7 +71,7 @@ When the builders are run, the git-push part will
 By default the changes are pushed to the 'auto' branch. The branch name can be
 tweaked using the GIT\_BRANCH environment variable in the builder.
 
-## Pull Request (PR) to OpenCPN/plugins
+## Making the Pull Request (PR) to OpenCPN/plugins
 
 Before making the pull request to OpenCPN/plugins make sure your fork of this is up to date. [This guide](https://rick.cogley.info/post/update-your-forked-repository-directly-on-github/) has been found useful.
 
