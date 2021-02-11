@@ -24,11 +24,27 @@ $ git remote update upstream   (Better safe than sorry)
 $ git checkout -b auto upstream/Beta   (Create a new auto branch based on Beta)
 $ git push -f origin auto:auto    (unconditionally overwrite the github branch)
 
+## Providing the link to your opencpn/plugins fork
+
+ Run the script *ci/new-credentials* in the TideFinder repo. The script will ask for the ssh url to your plugins fork repo and a secret password.
+![1.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
+
+*  Dont forget the password...
+*  The script will create an encrypted private + a public key in the *ci* directory. Commit and push these to Github TideFinder.
+*  Register the new public key (displayed by new-credentials) as a deployment key with write permissions (Allow write access) on your github OpenCPN plugins fork repo (in Settings | Deploy keys)
+
+![10.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/10.deploy.key.jpg)
+
+![9.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/9.deploy.key.jpg)
+
+
 After the builds the auto branch is merged with the Beta to allow a pull request from this branch to OpenCPN/plugins/Beta. The metadata files for TideFinder are added to the Beta catalog.
 
         $ cd plugins
         $ git checkout -b auto master
         $ git push origin auto:auto
+
+
 
   - Run the script *ci/new-credentials* in your plugin repo (the real plugin, not the OpenCPN/plugins clone).
     Script will ask for your ssh url to your clone of OpenCPN/plugins and a
