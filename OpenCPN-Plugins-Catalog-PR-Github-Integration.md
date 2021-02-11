@@ -19,15 +19,12 @@ Create an 'auto' branch. By default this is a clone of the master branch. The au
 
 Delete the auto branch if it exists. Create a new auto branch based on plugins/Beta:
 
-
     $ git branch -D auto    (drop the auto branch completely)
     $ git remote update upstream   (Better safe than sorry)
     $ git checkout -b auto upstream/Beta   (Create a new auto branch based on Beta)
     $ git push -f origin auto:auto    (unconditionally overwrite the github branch)
 
-
-
-
+After the builds the auto branch is merged with the Beta to allow a pull request from this branch to OpenCPN/plugins/Beta. The metadata files for TideFinder are then added to the Beta catalog.
 
 ## Providing the link to your opencpn/plugins fork
 
@@ -53,13 +50,15 @@ Delete the auto branch if it exists. Create a new auto branch based on plugins/B
       + GIT_REPO: The ssh-based url to your OpenCPN/plugins clone, the same as
         entered to new-credentials.
 
+### Security
 
+The private ssh key created by new-credentials is encrypted using a standard DES
+alghorithm. There is probably some room to crack this given the fact that part of
+ciphertext is known. The encryption would be stronger if the header and trailer
+of the key wasn't encrypted.
 
-After the builds the auto branch is merged with the Beta to allow a pull request from this branch to OpenCPN/plugins/Beta. The metadata files for TideFinder are added to the Beta catalog.
-
-        $ cd plugins
-        $ git checkout -b auto master
-        $ git push origin auto:auto
+That said, given the context this should be reasonably safe. At least, a separate
+ssh key is used for this purpose, a key which could be easily revoked.
 
 
 
@@ -71,31 +70,6 @@ When the build is run, the git-push part will
 
 By default the changes are pushed to the 'auto' branch. The branch name can be
 tweaked using the GIT\_BRANCH environment variable in the builder.
-
-### Making a Pull Request
-
-The builds will make commits in the auto branch, one for each build. To make
-a PR from these do something like:
-
-    $ git checkout auto
-    $ git rebase master
-    $ git checkout master
-    $ git merge --squash auto
-
-The rebase operation should not be strictly necessary, but will pick up
-possible errors if the metadata has been changed by other means. The --squash
-option lumps the too many commits in the auto branch (one for each build) to
-a single one, keeping the master branch tidy.
-
-### Security
-
-The private ssh key created by new-credentials is encrypted using a standard DES
-alghorithm. There is probably some room to crack this given the fact that part of
-ciphertext is known. The encryption would be stronger if the header and trailer
-of the key wasn't encrypted.
-
-That said, given the context this should be reasonably safe. At least, a separate
-ssh key is used for this purpose, a key which could be easily revoked.
 
 ## Pull Request (PR) to opencpn/plugins
 
@@ -120,6 +94,12 @@ Then:
     * $ git merge --squash auto
     * $ git commit
     * $ git push
+
+The rebase operation should not be strictly necessary, but will pick up
+possible errors if the metadata has been changed by other means. The --squash
+option lumps the too many commits in the auto branch (one for each build) to
+a single one, keeping the master branch tidy.
+
 
 A PR (pull request) can then be made from your plugins master branch for updating the master catalog of OpenCPN/plugins.
 
