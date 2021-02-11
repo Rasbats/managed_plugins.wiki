@@ -48,6 +48,13 @@ Delete the auto branch if it exists. Create a new auto branch based on plugins/B
 ![9.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/9.deploy.key.jpg)
 
 
+   - Set environment variables in all builders e. g., Circleci, Travis and Appveyor:
+      + GIT_KEY_PASSWORD:  Password entered to new-credentials.
+      + GIT_REPO: The ssh-based url to your OpenCPN/plugins clone, the same as
+        entered to new-credentials.
+
+
+
 After the builds the auto branch is merged with the Beta to allow a pull request from this branch to OpenCPN/plugins/Beta. The metadata files for TideFinder are added to the Beta catalog.
 
         $ cd plugins
@@ -55,10 +62,6 @@ After the builds the auto branch is merged with the Beta to allow a pull request
         $ git push origin auto:auto
 
 
-   - Set environment variables in all builders e. g., Circleci, Travis and Appveyor:
-      + GIT_KEY_PASSWORD:  Password entered to new-credentials.
-      + GIT_REPO: The ssh-based url to your OpenCPN/plugins clone, the same as
-        entered to new-credentials.
 
 When the build is run, the git-push part will
 
