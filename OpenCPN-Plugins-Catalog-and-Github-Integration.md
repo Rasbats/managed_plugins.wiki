@@ -21,9 +21,9 @@ To enable this support:
 
       + Builds targeting the **beta catalog** is handled in a similar way:
  
-            $ git branch -D auto                    # Drop the auto branch completely)
-            $ git remote update upstream            # Better safe than sorry)
-            $ git checkout -b auto upstream/Beta    # Create a new auto branch based on Beta)
+            $ git branch -D auto                    # Drop the auto branch completely
+            $ git remote update upstream            # Better safe than sorry
+            $ git checkout -b auto upstream/Beta    # Create a new auto branch based on Beta
             $ git push -f origin auto:auto          # Unconditionally overwrite the github branch
 
   - Run the script *ci/new-credentials* in the TideFinder repo. The script will ask for the ssh url to
