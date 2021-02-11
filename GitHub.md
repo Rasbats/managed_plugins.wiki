@@ -51,43 +51,6 @@ The beta build can be tested in the same way as the experimental untagged versio
 
 When you want the plugin to be added to the master catalog another tagged build is made. The tag name must not contain 'beta'. For example 'v1.2.5'. The source code for tagged builds, either beta or production ends up in GitHub TideFinder repo tag pages. The reason for using untagged builds initially is to avoid cluttering up this part of your GitHub repo. Unwanted tags can be removed [[using this technique|Useful Stuff]].
 
-## Pull Request (PR) to opencpn/plugins
 
-Before making the pull request to OpenCPN/plugins make sure your fork of this is up to date. [This guide](https://rick.cogley.info/post/update-your-forked-repository-directly-on-github/) has been found useful.
-
-The builders will make commits in your plugins fork auto branch, one for each build. These commits are the metadata files which work with the plugin installer of the main OpenCPN program. In beta and production mode they become part of the beta and master catalogs of plugins in OpenCPN.
-
-**Master catalog**
-
-If you are adding the metadata files from your plugins auto branch to your OpenCPN/plugins fork master branch it goes like this:
-
-This may be needed to sync the master branch:
-
-    * $ git checkout master
-    * $ git rebase upstream/master
-
-Then:
-
-    * $ git checkout auto
-    * $ git rebase master
-    * $ git checkout master
-    * $ git merge --squash auto
-    * $ git commit
-    * $ git push
-
-A PR (pull request) can then be made from your plugins master branch for updating the master catalog of OpenCPN/plugins.
-
-**Beta catalog**
-
-If you configured for Beta metadata files you need:
-
-    * $ git checkout auto
-    * $ git rebase Beta
-    * $ git checkout Beta
-    * $ git merge --squash auto
-    * $ git commit
-    * $ git push
-
-The new TideFinder metadata files have been added to your OpenCPN/plugins fork Beta branch. A PR results in updating the Beta catalog of OpenCPN/plugins, if it is accepted.
 
 [[Return to the main guide|Alternative Workflow]]
