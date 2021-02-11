@@ -44,6 +44,7 @@ After the builds the auto branch is merged with the Beta to allow a pull request
 
 ![9.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/9.deploy.key.jpg)
 
+## Environment Variables
 
    - Set environment variables in all builders e. g., Circleci, Travis and Appveyor:
       + GIT_KEY_PASSWORD:  Password entered to new-credentials.
