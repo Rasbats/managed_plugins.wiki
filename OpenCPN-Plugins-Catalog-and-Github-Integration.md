@@ -77,7 +77,7 @@ Before making the pull request to OpenCPN/plugins make sure your fork of this is
 
 The builders have made commits in your plugins fork auto branch, one for each build. These commits are the metadata files which work with the plugin installer of the main OpenCPN program. In beta and production mode they become part of the beta and master catalogs of plugins in OpenCPN.
 
-### Master catalog
+#### Master catalog
 
 If you are adding the metadata files from your plugins auto branch to your OpenCPN/plugins fork master branch it goes like this:
 
@@ -103,7 +103,7 @@ a single one, keeping the master branch tidy.
 
 A PR (pull request) can then be made from your plugins master branch for updating the master catalog of OpenCPN/plugins.
 
-### Beta catalog
+#### Beta catalog
 
 If you configured for Beta metadata files you need:
 
