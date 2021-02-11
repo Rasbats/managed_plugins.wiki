@@ -16,7 +16,7 @@ This Rasbats GitHub repo is a fork of opencpn/plugins: [https://github.com/openc
 
 ## Prepare your plugin repository
 
-The preparations are shown [[here|OpenCPN-Plugins-Catalog-Github-Integration]].
+The preparations are shown [[here|OpenCPN-Plugins-Catalog-and-Github-Integration]].
 
 ## Building the plugin
 
@@ -53,6 +53,6 @@ When you want the plugin to be added to the master catalog another tagged build 
 
 ## Integrating the builds with the OpenCPN Catalog
 
-The steps needed for this are shown [[here|OpenCPN-Plugins-Catalog-Github-Integration#after-the-build]].
+The steps needed for this are shown [[here|OpenCPN-Plugins-Catalog-and-Github-Integration#after-the-build]].
 
 [[Return to the main guide|Alternative Workflow]]
