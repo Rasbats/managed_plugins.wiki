@@ -53,8 +53,8 @@ advantages:
             flatpak/org.opencpn.opencpn.plugin.TideFinder.yaml
         $ git mv shipdriver-plugin.xml.in tidefinder-plugin.xml.in
     
-    Then, proceed to Editing files as described in  the 
-    [GUI method](/Rasbats/managed_plugins/wiki/Plugin-Adaptation#files-to-edit)
+    Use the actaul plugin name instead of TideFinder. Then, proceed to Editing files as described
+    in the [GUI method](/Rasbats/managed_plugins/wiki/Plugin-Adaptation#files-to-edit)
 
 
 ### The GUI method
