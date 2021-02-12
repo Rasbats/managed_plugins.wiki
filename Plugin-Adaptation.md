@@ -87,13 +87,12 @@ https://github.com/Rasbats/managed_plugins/wiki/Cloud-Service-Changes#now-check-
   * CMakeLists.txt
   * TideFinder-plugin.xml.in
   * org.opencpn.OpenCPN.Plugin.TideFinder.yaml
-  * appveyor.yml
 
 It may be easiest to use two text editor windows, one showing the TideFinder file with the other showing ShipDriver.
 
   - **README.md** 
 
-    Change the building instructions and make other edits as necessary.
+    Change the building instructions and copyright notice (important!), make other edits as necessary.
 
   - **CMakeLists.txt**
 
@@ -105,16 +104,12 @@ It may be easiest to use two text editor windows, one showing the TideFinder fil
 
     Remove 'src/ocpn_plugin.h' from the source files. This is in the libs/api-16 directory and used later, when building.
 
-  - **TideFinder-plugin.xml.i**n
+  - **TideFinder-plugin.xml.in**
 
     Edit this file using the ShipDriver file as a guide.
 
   - **org.opencpn.OpenCPN.Plugin.TideFinder.yaml**
 
     This file is found in the 'flatpak' directory. Just 3 name substitutions.
-
-  - **appveyor.yml**
-
-    Just one substitution.
 
 [[Return to the workflow guide|Alternative Workflow]]
