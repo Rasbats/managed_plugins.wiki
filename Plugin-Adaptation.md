@@ -35,18 +35,28 @@ advantages:
 
         $ git rm -rf  .circleci build-deps ci flatpak libs mingw cmake
         $ git checkout shipdriver/master  .circleci build-deps ci flatpak libs mingw cmake
-        $ git mv flatpak/org.opencast.opencpn.plugin.ShipDriver.yaml \
-             flatpak/org.opencpn.opencpn.plugin.TideFinder.yaml
         $ git commit -m "Initial import of shipdriver directories"
 
-  - Update all plain files (use actual plugin name instead of tidefinder-plugin.xml.in)
+  - Update plain files (use actual plugin name instead of tidefinder-plugin.xml.in)
         
         $ git checkout shipdriver/master \
-             .cmake-format.yaml .travis.yml appveyor.yml config.h.in COPYING shipdriver-plugin.xml.in 
-        $ git mv shipdriver-plugin.xml.in tidefinder-plugin.xml.in
+             .cmake-format.yaml .travis.yml appveyor.yml config.h.in COPYING 
         $ git commit -m "Initial import of shipdriver files."
 
-  - Proceed to editing files as described in the GUI method. 
+  - Update files which should be edited. This part requires that the previous version is
+    available. One could use backup copies, use git to make a diff against previous version,
+    use an editor with git support. YMMV. In any case, make sure that current version is available
+    by other means before updating these files.
+
+        $ git checkout shipdriver/master README.md \
+            CMakeLists.txt shipdriver-plugin.xml.in org.opencpn.OpenCPN.Plugin.ShipDriver.yaml
+        $ git mv flatpak/org.opencast.opencpn.plugin.ShipDriver.yaml \
+            flatpak/org.opencpn.opencpn.plugin.TideFinder.yaml
+        $ git mv shipdriver-plugin.xml.in tidefinder-plugin.xml.in
+    
+    Then, proceed to Editing files as described in the GUI method
+
+
 
 ### The GUI method
 
