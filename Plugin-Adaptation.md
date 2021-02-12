@@ -30,14 +30,13 @@ advantages:
         $ git remote add shipdriver https://github.com/Rasbats/shipdriver_pi.git
         $ git remote update shipdriver
 
-  - Update all directories with the shipdriver templates (you probably want another
-    name for org.opencpn.opencpn.plugin.TideFinder.yaml based on actual plugin). 
+  - Update all directories with the shipdriver templates.
 
         $ git rm -rf  .circleci build-deps ci flatpak libs mingw cmake
         $ git checkout shipdriver/master .circleci build-deps ci flatpak libs mingw cmake
         $ git commit -m "Initial import of shipdriver directories"
 
-  - Update plain files (use actual plugin name instead of tidefinder-plugin.xml.in)
+  - Update plain files.
         
         $ git checkout shipdriver/master \
              .cmake-format.yaml .travis.yml appveyor.yml config.h.in COPYING 
