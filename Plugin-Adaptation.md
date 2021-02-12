@@ -50,7 +50,9 @@ advantages:
 
 ### The GUI method
 
-Use the [ShipDriver files/directories](https://github.com/Rasbats/shipdriver_pi) to make the changes required.
+Use the [ShipDriver files/directories](https://github.com/Rasbats/shipdriver_pi) to make the
+changes required. In order to do this, clone the github repository, nad make sure the clone 
+is updated.
 
 ![1files.jpg](https://github.com/Rasbats/managed/blob/main/images/1files.jpg)
 
@@ -75,6 +77,9 @@ Use the [ShipDriver files/directories](https://github.com/Rasbats/shipdriver_pi)
   * config.h.in
   * COPYING
   * shipdriver-plugin.xml.in  (**rename as TideFinder-plugin.xml.in**)
+
+Windows users need to consider permission problems on these files as described in
+https://github.com/Rasbats/managed_plugins/wiki/Cloud-Service-Changes#now-check-the-cloud-services-for-errors
 
 #### Files to edit
 
