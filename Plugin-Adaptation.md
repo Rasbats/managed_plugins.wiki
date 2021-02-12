@@ -51,7 +51,7 @@ advantages:
 ### The GUI method
 
 Use the [ShipDriver files/directories](https://github.com/Rasbats/shipdriver_pi) to make the
-changes required. In order to do this, clone the github repository, nad make sure the clone 
+changes required. In order to do this, clone the github repository, and make sure the clone 
 is updated.
 
 ![1files.jpg](https://github.com/Rasbats/managed/blob/main/images/1files.jpg)
