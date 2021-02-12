@@ -30,10 +30,12 @@ advantages:
         $ git remote add shipdriver https://github.com/Rasbats/shipdriver_pi.git
         $ git remote update shipdriver
 
-  - Update all directories with the shipdriver templates.
+  - Update all directories with the shipdriver templates. Use actual plugin name, 
+    not tidefinder-plugin.
 
         $ git rm -rf  .circleci build-deps ci flatpak libs mingw cmake
         $ git checkout shipdriver/master .circleci build-deps ci flatpak libs mingw cmake
+        $ git mv shipdriver-plugin.xml.in tidefinder-plugin.xml.in
         $ git commit -m "Initial import of shipdriver directories"
 
   - Update plain files.
@@ -51,7 +53,6 @@ advantages:
             shipdriver-plugin.xml.in flatpak/org.opencpn.OpenCPN.Plugin.ShipDriver.yaml
         $ git mv flatpak/org.opencast.opencpn.plugin.ShipDriver.yaml \
             flatpak/org.opencpn.opencpn.plugin.TideFinder.yaml
-        $ git mv shipdriver-plugin.xml.in tidefinder-plugin.xml.in
     
     Use the actaul plugin name instead of TideFinder. Then, proceed to Editing files as described
     in the [GUI method](/Rasbats/managed_plugins/wiki/Plugin-Adaptation#files-to-edit)
@@ -94,7 +95,6 @@ https://github.com/Rasbats/managed_plugins/wiki/Cloud-Service-Changes#now-check-
 
   * README.md
   * CMakeLists.txt
-  * TideFinder-plugin.xml.in
   * org.opencpn.OpenCPN.Plugin.TideFinder.yaml
 
 It may be easiest to use two text editor windows, one showing the TideFinder file with the other showing ShipDriver.
@@ -113,9 +113,6 @@ It may be easiest to use two text editor windows, one showing the TideFinder fil
 
     Remove 'src/ocpn_plugin.h' from the source files. This is in the libs/api-16 directory and used later, when building.
 
-  - **TideFinder-plugin.xml.in**
-
-    Edit this file using the ShipDriver file as a guide.
 
   - **org.opencpn.OpenCPN.Plugin.TideFinder.yaml**
 
