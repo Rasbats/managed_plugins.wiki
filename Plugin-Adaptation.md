@@ -101,7 +101,7 @@ It may be easiest to use two text editor windows, one showing the TideFinder fil
 
   - **README.md** 
 
-    Change the building instructions and copyright notice (important!), make other edits as necessary.
+    Change the description, building instructions and copyright notice (important!), make other edits as necessary.
 
   - **CMakeLists.txt**
 
