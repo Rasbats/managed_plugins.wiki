@@ -94,7 +94,7 @@ https://github.com/Rasbats/managed_plugins/wiki/Cloud-Service-Changes#now-check-
 
   * README.md
   * CMakeLists.txt
-  * org.opencpn.OpenCPN.Plugin.TideFinder.yaml
+  * org.opencpn.OpenCPN.Plugin.TideFinder.yaml (in the flatpak directory)
 
 It may be easiest to use two text editor windows, one showing the TideFinder file with the other showing ShipDriver.
 
