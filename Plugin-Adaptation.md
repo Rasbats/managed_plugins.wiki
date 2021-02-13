@@ -91,7 +91,7 @@ is updated.
 Windows users need to consider permission problems on these files as described in
 https://github.com/Rasbats/managed_plugins/wiki/Cloud-Service-Changes#now-check-the-cloud-services-for-errors
 
-#### Files to edit
+## Files to edit
 
   * README.md
   * CMakeLists.txt
