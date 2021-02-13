@@ -55,8 +55,7 @@ advantages:
             flatpak/org.opencpn.opencpn.plugin.TideFinder.yaml
     
     Use the actaul plugin name instead of TideFinder. Then, proceed to Editing files as described
-    in the [GUI method](/Rasbats/managed_plugins/wiki/Plugin-Adaptation#files-to-edit)
-
+    in [this section](/Rasbats/managed_plugins/wiki/Plugin-Adaptation#files-to-edit)
 
 ### The GUI method
 
