@@ -37,6 +37,7 @@ advantages:
         $ git checkout shipdriver/master .circleci build-deps ci flatpak libs mingw cmake
         $ git mv shipdriver-plugin.xml.in tidefinder-plugin.xml.in
         $ git commit -m "Initial import of shipdriver directories"
+        $ git push
 
   - Update plain files.
         
