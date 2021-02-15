@@ -52,7 +52,7 @@ advantages:
 
         $ git checkout shipdriver/master README.md CMakeLists.txt \
             shipdriver-plugin.xml.in flatpak/org.opencpn.OpenCPN.Plugin.ShipDriver.yaml
-        $ git mv flatpak/org.opencast.opencpn.plugin.ShipDriver.yaml \
+        $ git mv flatpak/org.opencpn.OpenCPN.Plugin.ShipDriver.yaml \
             flatpak/org.opencpn.opencpn.plugin.TideFinder.yaml
     
     Use the actaul plugin name instead of TideFinder. Then, proceed to Editing files as described
