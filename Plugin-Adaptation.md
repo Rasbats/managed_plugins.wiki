@@ -51,8 +51,8 @@ advantages:
     by other means before updating these files using:
 
         $ git checkout shipdriver/master README.md CMakeLists.txt \
-            shipdriver-plugin.xml.in flatpak/org.opencpn.OpenCPN.Plugin.ShipDriver.yaml
-        $ git mv flatpak/org.opencpn.OpenCPN.Plugin.ShipDriver.yaml \
+            shipdriver-plugin.xml.in flatpak/org.opencpn.OpenCPN.Plugin.shipdriver.yaml
+        $ git mv flatpak/org.opencpn.OpenCPN.Plugin.shipdriver.yaml \
             flatpak/org.opencpn.opencpn.plugin.TideFinder.yaml
     
     Use the actaul plugin name instead of TideFinder. Then, proceed to Editing files as described
