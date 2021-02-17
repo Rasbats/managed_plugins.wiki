@@ -42,7 +42,7 @@ To enable this support:
   - Register the new public key (displayed by new-credentials) as a deployment key with write permissions 
     (Allow write access) on your github OpenCPN plugins fork repo (in Settings | Deploy keys):
 
-    [10.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/10.deploy.key.jpg)
+    ![10.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/10.deploy.key.jpg)
 
     After adding the key things should look like:
 
