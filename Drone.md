@@ -14,7 +14,7 @@ The settings page appears. The only area which needs editing is 'Secrets'. These
 
 ![3.png](https://github.com/Rasbats/managed/blob/main/images/drone/3.png)
 
-Add the Secrets. Easiest to copy from Appveyor.
+Add the Secrets. It is easiest to copy these from Appveyor.
 
 ![4.png](https://github.com/Rasbats/managed/blob/main/images/drone/4.png)
 
