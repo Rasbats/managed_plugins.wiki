@@ -4,11 +4,11 @@
 
 The following free opensource accounts/services are required:
 
-  - Deployment Repository [[https://cloudsmith.io/|Cloudsmith]]
-  - Build Tool [[https://circleci.com/|CircleCI]]
-  - Build Tool [[https://www.appveyor.com/|Appveyor]]
-  - Build Tool [[https://drone.io/|Drone]]
-  - Source Code Repository [[https://github.com/|GitHub]]
+  - Deployment Repository [[https://cloudsmith.io/|https://cloudsmith.io/]]
+  - Build Tool [[https://circleci.com/|https://circleci.com/]]
+  - Build Tool [[https://www.appveyor.com/|https://www.appveyor.com/]]
+  - Build Tool [[https://drone.io/|https://drone.io/]]
+  - Source Code Repository [[https://github.com/|https://github.com/]]
 
 Use the links below to see how these services are set up. Probably best to proceed in this order to avoid retracing steps.
 
