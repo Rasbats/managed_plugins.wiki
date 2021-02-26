@@ -1,4 +1,4 @@
-### Appveyor
+### Setting up Appveyor
 
 **Sign in with your GitHub account.**
 
