@@ -31,6 +31,12 @@ The Environment Variables should be similar to this.
 
 **Set the environment variables**
 
+## Drone
+
+**Add the Secrets**
+
+[[Setting up Drone|Drone]]
+
 ### Experimenting with a new build
 
 So far none of the pushes to the GitHub TideFinder repo have been tagged. We will continue like this as we test the build.
@@ -70,22 +76,14 @@ should read:
 
 ![1.appveyor.error.jpg](https://github.com/Rasbats/managed/blob/main/images/build.errors/1.appveyor.error.jpg)
 
-**Travis**
-The scripts copied from ShipDriver do not have execute permission. As a result permission to run is denied.
+**CircleCI**
 
-![2.travis.error.jpg](https://github.com/Rasbats/managed/blob/main/images/build.errors/2.travis.error.jpg)
+![3.circleci.error.jpg](https://github.com/Rasbats/managed/blob/main/images/build.errors/3.circleci.error.jpg)
 
 This results from copying script files from ShipDriver to TideFinder on Windows. Permissions are not copied. To set these again the Git command can be used for the scripts in ci/.
 
 * git update-index  --chmod=+x foo.sh
 * git commit -m "Adding execute permissions to foo.sh"
 * git push
-
-**CircleCI**
-The scripts copied from ShipDriver do not have execute permission. As a result permission to run is denied.
-
-![3.circleci.error.jpg](https://github.com/Rasbats/managed/blob/main/images/build.errors/3.circleci.error.jpg)
-
-Again this is due to copying files on Windows. Once set as above the build will work.
 
 [[Return to the main guide|Alternative Workflow]]
