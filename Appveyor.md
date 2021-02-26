@@ -20,5 +20,7 @@ Select 'Environment' and add the variables. These are the same ones used in Circ
 
 ![5.appveyor.jpg](https://github.com/Rasbats/managed/blob/main/images/5.appveyor.jpg)
 
+Remember to save the variables.
+
 [[Return to the main guide|Alternative Workflow]]
 
