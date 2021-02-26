@@ -2,11 +2,9 @@
 
 **Sign in with GitHub**
 
-![0.travis.jpg](https://github.com/Rasbats/managed/blob/main/images/0.travis.jpg)
-
 **The Dashboard has a list of your GitHub repos. Switch on TideFinder_pi**
 
-![1.travis.jpg](https://github.com/Rasbats/managed/blob/main/images/1.travis.jpg)
+![1.travis.jpg](https://github.com/Rasbats/managed/blob/main/images/drone/1.jpg)
 
 **Use the plus to add the TideFinder GitHub repo.**
 
