@@ -42,7 +42,7 @@ advantages:
   - Update plain files.
         
         $ git checkout shipdriver/master \
-             .cmake-format.yaml .travis.yml appveyor.yml config.h.in COPYING 
+             .cmake-format.yaml .drone.yml appveyor.yml config.h.in COPYING 
         $ git commit -m "Initial import of shipdriver files."
 
   - Update files which should be edited. This part requires that the previous version is
@@ -82,7 +82,7 @@ is updated.
 #### These ShipDriver files are added to the TideFinder/ directory:
 
   * .cmake-format.yaml
-  * .travis.yml
+  * .drone.yml
   * appveyor.yml
   * config.h.in
   * COPYING
