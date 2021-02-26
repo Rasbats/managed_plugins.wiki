@@ -7,7 +7,7 @@ The following free opensource accounts/services are required:
   - Deployment Repository [[https://cloudsmith.io/|Cloudsmith]]
   - Build Tool [[https://circleci.com/|CircleCI]]
   - Build Tool [[https://www.appveyor.com/|Appveyor]]
-  - Build Tool [[https://travis-ci.org/|Travis]]
+  - Build Tool [[https://drone.io/|Drone]]
   - Source Code Repository [[https://github.com/|GitHub]]
 
 Use the links below to see how these services are set up. Probably best to proceed in this order to avoid retracing steps.
@@ -20,7 +20,7 @@ This entity hosts the tarballs and metadata files that form the heart of the man
 
 The purpose of the managed system is to produce installers for multiple operating systems. CircleCI hosts virtual machines for a number of OS.
 
-**[[3. Travis CI|Travis]]**
+**[[3. Drone|Drone]]**
 
 Hosts a virtual machine for the creation of installers for the Raspbian ARMHF system.
 
@@ -38,7 +38,7 @@ For this guide the plugin [[TideFinder_pi|https://github.com/Rasbats/TideFinder_
 
 **[[Cloud Service Changes|Cloud Service Changes]]**
 
-Environment variables are added to appveyor, circleci and travis. Changes are needed for the GitHub TideFinder and Plugins repositories.
+Environment variables are added to appveyor, circleci and Drone. Changes are needed for the GitHub TideFinder and Plugins repositories.
 
 **[[Local Build|Local-Build]]**
 
