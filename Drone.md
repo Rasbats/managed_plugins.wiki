@@ -4,7 +4,7 @@
 
 **The Dashboard has a list of your GitHub repos. Switch on TideFinder_pi**
 
-![1.travis.jpg](https://github.com/Rasbats/managed/blob/main/images/drone/1.jpg)
+![1.jpg](https://github.com/Rasbats/managed/blob/main/images/drone/1.jpg)
 
 **Use the plus to add the TideFinder GitHub repo.**
 
