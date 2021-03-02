@@ -14,7 +14,7 @@ To enable and configure these builds:
 
    4. Set up environments variables as required. These are called secrets and are configured in _Settings | Secrets_. 
  
-         - To enable Cloudsmith uploads define CLOUDSMITH_API_KEY.
+         - To enable Cloudsmith uploads: define CLOUDSMITH_API_KEY.
 
          - To enable the git push functionality as described in the 
            [git push page](/Rasbats/managed_plugins/wiki/OpenCPN-Plugins-Catalog-and-Github-Integration): 
