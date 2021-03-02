@@ -1,6 +1,6 @@
 Github Actions (GA) are used to build flatpak plugins. These builds uses Leamas's  hardware and have restricted access. There are two options: disable these builds or enabling them. 
 
-To disable the GA builds: disable all actions builds in the Github UI, in _Settings | Actions._ Unless configured  GA will  fail in each build, causing the dreaded 'failed' icon.
+To disable the GA builds: disable all actions builds in the Github UI, in _Settings | Actions._ Unless configured  GA will otherwise fail in each build, causing the dreaded 'failed' icon.
 
 To enable and configure these builds:
 
