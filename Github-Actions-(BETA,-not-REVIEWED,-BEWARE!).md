@@ -22,7 +22,9 @@ To enable and configure these builds:
 
          - To use [custom cloudsmith repositores](/Rasbats/managed_plugins/wiki/Custom-cloudsmith-repositories): define CLOUDSMITH_UNSTABLE_REPO, CLOUDSMITH_BETA_REPO,  CLOUDSMITH_STABLE_REPO
 
-  5. In the new repository, create a remote which refers to the old, something like
+  5. Clone the new-repository you have made by using the git url. (https://github.com/leamas-ga/new-repository.git)
+
+  6. In this new repository, create a remote which refers to the old, something like
 
            $ cd new-repository
            $ git remote add upstream https://github.com/exampleuser/old-repository.git
