@@ -1,6 +1,6 @@
-Github Actions (GA) are used to build flatpak plugins. These builds uses Leamas's  hardware and have restricted access. There are two options: disable these builds or enabling them. 
+Github Actions (GA) are used to build flatpak plugins. These builds uses Leamas's  hardware and have restricted access. There are two options: disabling these builds or enabling them. 
 
-To disable the GA builds: disable all actions builds in the Github UI, in _Settings | Actions._ Unless configured  GA will otherwise fail in each build, causing the dreaded 'failed' icon.
+In any case: disable all actions in the Github UI, in _Settings | Actions._ GA will otherwise fail in each build, causing the dreaded 'failed' icon. If the Flatpak builds should not be configured, this is the only step necessary.
 
 To enable and configure these builds:
 
@@ -22,12 +22,11 @@ To enable and configure these builds:
 
          - To use [custom cloudsmith repositores](/Rasbats/managed_plugins/wiki/Custom-cloudsmith-repositories): define CLOUDSMITH_UNSTABLE_REPO, CLOUDSMITH_BETA_REPO,  CLOUDSMITH_STABLE_REPO
 
-  5. Clone the new-repository you have made, by using the git url. (https://github.com/leamas-ga/new-repository.git)
-
-  6. In this new repository, create a remote which refers to the old, something like
+  5. In the new repository, create a remote which refers to the old, something like
 
            $ cd new-repository
            $ git remote add upstream https://github.com/exampleuser/old-repository.git
+
  
 This is the end of the initial setup. To actually make a build, import the changes from the old repo and push them to the new (the one in leamas-ga):
 
