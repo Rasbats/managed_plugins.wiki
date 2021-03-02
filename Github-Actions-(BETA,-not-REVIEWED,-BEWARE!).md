@@ -12,12 +12,12 @@ To enable and configure these builds:
            $ cd old-repository.git
            $ git push --mirror git@github.com:leamas-ga/new-repository.git
 
-   - Set up environments variables as required. These are called secrets and are configured in _Settings | Secrets_. To enable Cloudsmith uploads define CLOUDSMITH_API_KEY (available in Cloudsmith UI, user icon top-right | Settings)
+   - Set up environments variables as required. These are called secrets and are configured in _Settings | Secrets_. To enable Cloudsmith uploads define CLOUDSMITH_API_KEY.
 
      To enable the git push functionality as described in the 
      [git push page](/Rasbats/managed_plugins/wiki/OpenCPN-Plugins-Catalog-and-Github-Integration): define GIT_REPO and GIT_KEY_PASSWORD
 
-     If you need to use [custom cloudsmith repositores](/Rasbats/managed_plugins/wiki/Custom-cloudsmith-repositories): CLOUDSMITH_UNSTABLE_REPO, CLOUDSMITH_BETA_REPO,  CLOUDSMITH_STABLE_REPO
+     If you need to use [custom cloudsmith repositores](/Rasbats/managed_plugins/wiki/Custom-cloudsmith-repositories): define CLOUDSMITH_UNSTABLE_REPO, CLOUDSMITH_BETA_REPO,  CLOUDSMITH_STABLE_REPO
 
   - In the new repository, create a remote which refers to the old, something like
 
