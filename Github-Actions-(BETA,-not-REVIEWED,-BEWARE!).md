@@ -5,7 +5,7 @@ To disable the GA builds: disable all actions builds in the Github UI, in _Setti
 To enable and configure these builds:
 
    - Request access to the builder, for example in a ticket to https://github.com/leamas/shipdriver_pi/.
-   - When approved, you will have write access in the https://github.com/leamas-ga group. In this group, create a private repository with a name similar, but not the same as the plugin repo. For example shipdriver-mike, related to the main repo shipdriver_pi. Keep the repo empty.
+   - When approved, you will have write access in the https://github.com/leamas-ga group. In this group, create a **private** repository with a name similar, but not the same as the plugin repo. For example shipdriver-mike, related to the main repo shipdriver_pi. Keep the repo empty.
    - Make the new repo a mirror copy of your own, something like
           
            $ git clone --bare https://github.com/exampleuser/old-repository.git
