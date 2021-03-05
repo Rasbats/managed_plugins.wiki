@@ -1,4 +1,4 @@
-Github Actions (GA) are used to build flatpak plugins. These builds uses Leamas's  hardware and have restricted access. There are two options: disabling these builds or enabling them. 
+Github Actions (GA) are used to build flatpak plugins for the new runtime 20.08, and also for aarch64.  These builds uses Leamas's  hardware and have restricted access. There are two options: disabling these builds or enabling them. 
 
 In any case: disable all actions in the Github UI, in _Settings | Actions._ GA will otherwise fail in each build, causing the dreaded 'failed' icon. If the Flatpak builds should not be configured, this is the only step necessary.
 
