@@ -30,7 +30,7 @@ To enable and configure these builds:
  
 This is the end of the initial setup. To actually make a build, import the changes from the old repo and push them to the new (the one in leamas-ga):
 
-           $ cd new-repository
-           $ git remote update upstream
-           $ git pull upstream master
-           $ git push origin master:master
+    $ cd new-repository
+    $ git remote update upstream
+    $ git pull upstream master
+    $ git push origin master:master
