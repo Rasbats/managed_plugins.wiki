@@ -81,9 +81,9 @@ The builders have made commits in the OpenCPN/plugins fork's auto branch, one fo
 
 #### Syncing master branch
 
-Before making the pull request to OpenCPN/plugins make sure your fork of this is up to date, and that the remote *upstream* exists. [This guide](https://rick.cogley.info/post/update-your-forked-repository-directly-on-github/) has been found useful. Or on the CLI:
+Before making the pull request to OpenCPN/plugins make sure your fork of this is up to date, and that the remote *upstream* exists. [This guide](https://rick.cogley.info/post/update-your-forked-repository-directly-on-github/) has been found useful. Or on the CLI (creating the upstream remote, the first line, is only required the first time):
 
-    $ git remote add upstream https://github.com/OpenCPN/plugins.git`    # Only required first time, ignore error messages.
+    $ git remote add upstream https://github.com/OpenCPN/plugins.git
     $ git remote update upstream
     $ git checkout master
     $ git rebase upstream/master
