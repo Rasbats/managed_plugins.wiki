@@ -90,7 +90,8 @@ Before making the pull request to OpenCPN/plugins make sure your fork of this is
 
 #### Master catalog
 
-If you are adding the metadata files from your plugins auto branch to your OpenCPN/plugins fork master branch it goes like this:
+Adding metadata files from the OpenCPN/plugins fork auto branch to the master branch
+goes like this:
 
     $ git checkout auto
     $ git rebase master
@@ -104,7 +105,7 @@ possible errors if the metadata has been changed by other means. The --squash
 option lumps the too many commits in the auto branch (one for each build) to
 a single one, keeping the master branch tidy.
 
-A PR (pull request) can then be made from your plugins master branch for updating
+A PR (pull request) can then be made from the master branch for updating
 the master catalog of OpenCPN/plugins.
 
 #### Beta catalog
@@ -118,7 +119,7 @@ If you configured for Beta metadata files you need:
     $ git commit
     $ git push
 
-The new TideFinder metadata files have been added to your OpenCPN/plugins fork Beta branch. A PR results in updating the Beta catalog of OpenCPN/plugins, if it is accepted.
+The new TideFinder metadata files have been added to your OpenCPN/plugins fork Beta branch. A PR, if accepted,  results in updating the Beta catalog of OpenCPN/plugins.
 
 ## Security
 
