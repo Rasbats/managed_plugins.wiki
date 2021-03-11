@@ -76,21 +76,21 @@ some logging.
 
 ## Making the Pull Request (PR) to OpenCPN/plugins
 
-Before making the pull request to OpenCPN/plugins make sure your fork of this is up to date, and that the remote *upstream* exists. [This guide](https://rick.cogley.info/post/update-your-forked-repository-directly-on-github/) has been found useful.
+The builders have made commits in the OpenCPN/plugins fork's auto branch, one for each build. These commits are the metadata files which work with the plugin installer of the main OpenCPN program. In beta and production mode they become part of the beta and master catalogs of plugins in OpenCPN.
 
-The builders have made commits in your plugins fork auto branch, one for each build. These commits are the metadata files which work with the plugin installer of the main OpenCPN program. In beta and production mode they become part of the beta and master catalogs of plugins in OpenCPN.
 
-#### Master catalog
+#### Syncing master branch
 
-If you are adding the metadata files from your plugins auto branch to your OpenCPN/plugins fork master branch it goes like this:
+Before making the pull request to OpenCPN/plugins make sure your fork of this is up to date, and that the remote *upstream* exists. [This guide](https://rick.cogley.info/post/update-your-forked-repository-directly-on-github/) has been found useful. Or on the CLI:
 
-This may be needed to sync the master branch:
-
+    $ git remote add upstream https://github.com/OpenCPN/plugins.git`    # Only required first time, ignore error messages.
     $ git remote update upstream
     $ git checkout master
     $ git rebase upstream/master
 
-Then:
+#### Master catalog
+
+If you are adding the metadata files from your plugins auto branch to your OpenCPN/plugins fork master branch it goes like this:
 
     $ git checkout auto
     $ git rebase master
