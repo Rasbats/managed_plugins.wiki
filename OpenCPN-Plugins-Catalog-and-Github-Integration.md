@@ -7,51 +7,51 @@ set up by the user. This fork can be used to make a PR against
 OpenCPN/plugins without further actions.
 
 To enable this support:
-  - Make sure you have a fork of https://github.com/OpenCPN/plugins.git
-    on Github.
-  - Create a branch called *auto* in this fork.
+  1. You obviously need a plugin; here, the TideFinder one is used as example.
+  1. You also need a fork of https://github.com/OpenCPN/plugins.git on Github.
+  1. Create a branch called *auto* in this fork.
 
-      + For builds targeting the **master catalog**: drop possible existing auto branch and create
-        a new on top of master:
+       - For builds targeting the **master catalog**: drop possible existing auto branch and create
+         a new on top of master:
   
-            $ git branch -D auto                    # if it exists, ignore possible error messages
-            $ git remote update upstream            # Pick up latest version of upstream
-            $ git checkout -b auto upstream/master  # Create new branch on top of master:
-            $ git push -f origin auto:auto          # push to clone, overwrite old branch.
+             $ git branch -D auto                    # if it exists, ignore possible error messages
+             $ git remote update upstream            # Pick up latest version of upstream
+             $ git checkout -b auto upstream/master  # Create new branch on top of master:
+             $ git push -f origin auto:auto          # push to clone, overwrite old branch.
 
-      + Builds targeting the **beta catalog** is handled in a similar way:
+       - Builds targeting the **beta catalog** is handled in a similar way:
  
-            $ git branch -D auto                    # Drop the auto branch completely
-            $ git remote update upstream            # Better safe than sorry
-            $ git checkout -b auto upstream/Beta    # Create a new auto branch based on Beta
-            $ git push -f origin auto:auto          # Unconditionally overwrite the github branch
+             $ git branch -D auto                    # Drop the auto branch completely
+             $ git remote update upstream            # Better safe than sorry
+             $ git checkout -b auto upstream/Beta    # Create a new auto branch based on Beta
+             $ git push -f origin auto:auto          # Unconditionally overwrite the github branch
 
-  - Run the script *ci/new-credentials* in the TideFinder repo. The script will ask for the ssh url to
-    your plugins fork repo and a secret password. The ssh url can be found in the Github UI:
+  1. Run the script *ci/new-credentials* in the TideFinder repo. The script will ask for the ssh url to
+     your plugins fork repo and a secret password. The ssh url can be found in the Github UI:
 
-    ![1.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
+     ![1.plugins.jpg](https://github.com/Rasbats/managed/blob/main/images/github/1.plugins.jpg)
 
-  - Dont forget the password...
-  - The script will create an encrypted private + a public key in the *ci* directory. Commit and push
-    these to Github TideFinder:
+  1. Dont forget the password...
+  1. The script will create an encrypted private + a public key in the TideFinder *ci* directory. Commit and push
+     these to Github:
 
-        $ git add ci/*.enc ci/*.pub
-        $ git commit -m "Add git deployment key."
-        $ git push origin master:master
+         $ git add ci/*.enc ci/*.pub
+         $ git commit -m "Add git deployment key."
+         $ git push origin master:master
 
-  - Register the new public key (displayed by new-credentials) as a deployment key with write permissions 
-    (Allow write access) on your github OpenCPN plugins fork repo (in Settings | Deploy keys):
+  1. Register the new public key (displayed by new-credentials) as a deployment key with write permissions 
+     (Allow write access) on your github OpenCPN plugins fork repo (in Settings | Deploy keys):
 
-    ![10.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/10.deploy.key.jpg)
+     ![10.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/10.deploy.key.jpg)
 
-    After adding the key things should look like:
+     After adding the key things should look like:
 
-    ![9.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/9.deploy.key.jpg)
+     ![9.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/9.deploy.key.jpg)
 
-  - Set environment variables in all builders e. g., Circleci, Travis and Appveyor:
-      + GIT_KEY_PASSWORD:  Password entered to new-credentials.
-      + GIT_REPO: The ssh-based url to your OpenCPN/plugins clone, the same as
-        entered to new-credentials.
+  1. Set environment variables in all builders like Circleci, drone.io and Appveyor:
+       + GIT_KEY_PASSWORD:  Password entered to new-credentials.
+       + GIT_REPO: The ssh-based url to your OpenCPN/plugins clone, the same as
+         entered to new-credentials.
 
 
 ## After the build
@@ -67,7 +67,7 @@ tweaked using the GIT\_BRANCH environment variable in the builder.
 
 ## Making the Pull Request (PR) to OpenCPN/plugins
 
-Before making the pull request to OpenCPN/plugins make sure your fork of this is up to date. [This guide](https://rick.cogley.info/post/update-your-forked-repository-directly-on-github/) has been found useful.
+Before making the pull request to OpenCPN/plugins make sure your fork of this is up to date, and that the *upstream* remote exists. [This guide](https://rick.cogley.info/post/update-your-forked-repository-directly-on-github/) has been found useful.
 
 The builders have made commits in your plugins fork auto branch, one for each build. These commits are the metadata files which work with the plugin installer of the main OpenCPN program. In beta and production mode they become part of the beta and master catalogs of plugins in OpenCPN.
 
