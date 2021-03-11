@@ -68,7 +68,7 @@ tweaked using the GIT\_BRANCH environment variable in the builder.
 
 ## Making the Pull Request (PR) to OpenCPN/plugins
 
-Before making the pull request to OpenCPN/plugins make sure your fork of this is up to date, and that the *upstream* remote exists. [This guide](https://rick.cogley.info/post/update-your-forked-repository-directly-on-github/) has been found useful.
+Before making the pull request to OpenCPN/plugins make sure your fork of this is up to date, and that the remote *upstream* exists. [This guide](https://rick.cogley.info/post/update-your-forked-repository-directly-on-github/) has been found useful.
 
 The builders have made commits in your plugins fork auto branch, one for each build. These commits are the metadata files which work with the plugin installer of the main OpenCPN program. In beta and production mode they become part of the beta and master catalogs of plugins in OpenCPN.
 
@@ -96,7 +96,8 @@ possible errors if the metadata has been changed by other means. The --squash
 option lumps the too many commits in the auto branch (one for each build) to
 a single one, keeping the master branch tidy.
 
-A PR (pull request) can then be made from your plugins master branch for updating the master catalog of OpenCPN/plugins.
+A PR (pull request) can then be made from your plugins master branch for updating
+the master catalog of OpenCPN/plugins.
 
 #### Beta catalog
 
