@@ -62,7 +62,7 @@ To enable this support which copies metadata from TideFinder to the OpenCPN/plug
 
 When the builders are run, the git-push part will
 
-  - Make a clone of your fork of the OpenCPN/plugins repository
+  - Make a clone of your OpenCPN/plugins fork repository
   - Add the new metadata file
   - Commit and push the change to the auto branch in your fork
 
