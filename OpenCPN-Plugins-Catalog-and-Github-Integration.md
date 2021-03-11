@@ -7,15 +7,18 @@ fork of OpenCPN/plugins set up by the user. This fork can be used to make a PR a
 OpenCPN/plugins. In particular, there is no need to download metadata files from Cloudsmith
 in order to make a PR.
 
-To enable this support:
-  1. You obviously need a plugin; here, the TideFinder one is used as example.
-  1. You also need a fork of https://github.com/OpenCPN/plugins.git on Github.
-  1. Create a branch called *auto* in this fork.
+Prerequisites:
+  - A plugin. Here, TideFinder is used as example.
+  - A fork of https://github.com/OpenCPN/plugins.git on Github. 
+
+To enable this support which copies metadata from TideFinder to the OpenCPN/plugins fork:
+
+  1. Create a branch called *auto* in the OpenCPN/plugins fork:
 
        - For builds targeting the **master catalog**: drop possible existing auto branch and create
          a new on top of master:
   
-             $ git branch -D auto                    # if it exists, ignore possible error messages
+             $ git branch -D auto                    # If it exists, ignore possible error messages
              $ git remote update upstream            # Pick up latest version of upstream
              $ git checkout -b auto upstream/master  # Create new branch on top of master:
              $ git push -f origin auto:auto          # push to clone, overwrite old branch.
@@ -41,7 +44,7 @@ To enable this support:
          $ git push origin master:master
 
   1. Register the new public key (displayed by new-credentials) as a deployment key with write permissions 
-     (Allow write access) on your github OpenCPN plugins fork repo (in Settings | Deploy keys):
+     (Allow write access) on your github OpenCPN/plugins fork repo (in Settings | Deploy keys):
 
      ![10.deploy.key.jpg](https://github.com/Rasbats/managed/blob/main/images/github/10.deploy.key.jpg)
 
