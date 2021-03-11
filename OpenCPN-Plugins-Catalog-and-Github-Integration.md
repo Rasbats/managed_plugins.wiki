@@ -7,6 +7,8 @@ fork of OpenCPN/plugins set up by the user. This fork can be used to make a PR a
 OpenCPN/plugins. In particular, there is no need to download metadata files from Cloudsmith
 in order to make a PR.
 
+## Configuration
+
 Prerequisites:
   - A plugin. Here, TideFinder is used as example.
   - A fork of https://github.com/OpenCPN/plugins.git on Github. 
@@ -62,12 +64,12 @@ To enable this support which copies metadata from TideFinder to the OpenCPN/plug
 
 When the builders are run, the git-push part will
 
-  - Make a clone of your OpenCPN/plugins fork repository
-  - Add the new metadata file
-  - Commit and push the change to the auto branch in your fork
+  - Make a clone of the OpenCPN/plugins fork repository
+  - Add the new metadata file.
+  - Commit and push the change to the auto branch in the OpenCPN/plugins fork
 
-By default the changes are pushed to the 'auto' branch. The branch name can be
-tweaked using the GIT\_BRANCH environment variable in the builder. 
+As mentioned, the changes are pushed to the 'auto' branch by default. The branch
+name can be tweaked using the GIT\_BRANCH environment variable in the builder. 
 
 If GIT\_KEY\_PASSWORD or GIT\_REPO is missing git-push will not do anything besides
 some logging.
