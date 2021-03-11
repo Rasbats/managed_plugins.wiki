@@ -55,7 +55,7 @@ To enable this support:
          entered to new-credentials.
 
 
-## After the build
+## During the build
 
 When the builders are run, the git-push part will
 
