@@ -67,7 +67,8 @@ When the builders are run, the git-push part will
   - Commit and push the change to the auto branch in your fork
 
 By default the changes are pushed to the 'auto' branch. The branch name can be
-tweaked using the GIT\_BRANCH environment variable in the builder.
+tweaked using the GIT\_BRANCH environment variable in the builder. If GIT\_KEY\_PASSWORD
+or GIT\_REPO is missing git-push will not do anything besides some logging.
 
 ## Making the Pull Request (PR) to OpenCPN/plugins
 
