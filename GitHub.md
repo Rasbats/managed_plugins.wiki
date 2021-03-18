@@ -23,7 +23,7 @@ The preparations for this repository are shown [[here|OpenCPN-Plugins-Catalog-an
 
 [[CircleCI|CircleCI]]
 
-[[Travis|Travis]]
+[[Drone|Drone]]
 
 [[Appveyor|Appveyor]]
 
