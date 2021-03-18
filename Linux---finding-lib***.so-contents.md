@@ -1,9 +1,10 @@
+Get the tarball download link for the plugin from Cloudsmith. Then using Terminal:
 
-    Get the tarball download link for the plugin from Cloudsmith. Then using Terminal:
-
-    *     wget <link to tarball>
-    *     tar xf tarball.tar.gz (Example: xf photolayer-3.4.2+3669.v3.4.2_ubuntu-gtk3-20.04-x86_64.tar.gz)
-    *     cd tarball-name
-    *     ldd $(find . -name *.so)
+       $ mkdir tmp
+       $ cd tmp     
+       $ wget <link to tarball>
+       $ tar xf *.tar.gz 
+       $ cd $(find . -type d -maxdepth -mindepth 1) 
+       $ ldd $(find . -name *.so)
 
 The output will show the names of the linked files.
