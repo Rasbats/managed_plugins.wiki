@@ -56,3 +56,10 @@ On Windows, this can be done in a plain cmd window, no bash is required. Of cour
     $ git checkout shipdriver/master ci .circleci
     $ git commit -m "Import ci/ and .circleci directories from shipdriver"
 
+## Sorting out my fork
+
+    $ git remote add upstream /url/to/original/repo
+    $ git fetch upstream
+    $ git checkout master
+    $ git reset --hard upstream/master  
+    $ git push origin master --force 
