@@ -108,7 +108,19 @@ a single one, keeping the master branch tidy.
 A PR (pull request) can then be made from the master branch for updating
 the master catalog of OpenCPN/plugins.
 
+#### Syncing Beta branch
+
+Before making the pull request to OpenCPN/plugins make sure your fork of this is up to date, and that the remote *upstream* exists. [This guide](https://rick.cogley.info/post/update-your-forked-repository-directly-on-github/) has been found useful. Or on the CLI (creating the upstream remote, the first line, is only required the first time):
+
+    $ git remote add upstream https://github.com/OpenCPN/plugins.git
+    $ git remote update upstream
+    $ git checkout Beta
+    $ git rebase upstream/Beta
+
+
 #### Beta catalog
+
+Make sure you have fetched the auto and Beta branches from the OpenCPN/fork to the clone on your PC. 
 
 If you configured for Beta metadata files you need:
 
