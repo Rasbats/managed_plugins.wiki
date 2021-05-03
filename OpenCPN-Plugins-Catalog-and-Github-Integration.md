@@ -122,6 +122,8 @@ Before making the pull request to OpenCPN/plugins make sure your fork of this is
 
 Make sure you have fetched the auto and Beta branches from the OpenCPN/fork to the clone on your PC. 
 
+Using GitHub Desktop it was necessary to delete the local plugins folder and clone again.
+
 If you configured for Beta metadata files you need:
 
     $ git checkout auto
