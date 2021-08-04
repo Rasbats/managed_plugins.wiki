@@ -63,3 +63,21 @@ On Windows, this can be done in a plain cmd window, no bash is required. Of cour
     $ git checkout master
     $ git reset --hard upstream/master  
     $ git push origin master --force 
+
+## Android Beta plugins
+
+To test a Beta plugin on Android:
+
+1. On Android, edit config file manually to enable the "import" option:
+     [Plugins]
+     CatalogExpert=1
+2. On your PC, install "adb". Many tutorials available on google.
+3. On the PC, download the plugin Beta tarball of interest. For example, ends up in ~/Downloads/foo_pi.tar.gz
+4. Connect the Android device to the PC by USB cable.
+5. Push the plugin to the device, using adb:
+      $ adb push ~/Downloads/foo_pi.tar.gz /storage/emulated/0
+6. Start OCPN on the Android device.
+7. Import the plugin, selecting the foo_pi.tar.gz from the /storage/emulated/0 directory.    
+
+You may, of course, directly download the foo_pi.tar.gz tarball directly to the device, if it has been published to Cloudsmith, so skipping the "adb" steps.
+Dave does not plan to enable CatalogExpert by default in Android releases. 
