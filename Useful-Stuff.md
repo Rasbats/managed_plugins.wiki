@@ -56,7 +56,7 @@ On Windows, this can be done in a plain cmd window, no bash is required. Of cour
     $ git checkout shipdriver/master ci .circleci
     $ git commit -m "Import ci/ and .circleci directories from shipdriver"
 
-**5 Sorting out my fork**
+**5. Sorting out my fork**
 
     $ git remote add upstream /url/to/original/repo
     $ git fetch upstream
@@ -64,7 +64,7 @@ On Windows, this can be done in a plain cmd window, no bash is required. Of cour
     $ git reset --hard upstream/master  
     $ git push origin master --force 
 
-**6 Android Beta plugins**
+**6. Android Beta plugins**
 
 To test a Beta plugin on Android:
 
@@ -82,7 +82,7 @@ To test a Beta plugin on Android:
 You may, of course, directly download the foo_pi.tar.gz tarball directly to the device, if it has been published to Cloudsmith, so skipping the "adb" steps.
 Dave does not plan to enable CatalogExpert by default in Android releases. 
 
-**7 Using pre-commit hook**
+**7. Using pre-commit hook**
 
 github desktop make no difference. But activate on the command line:
 
@@ -90,3 +90,8 @@ github desktop make no difference. But activate on the command line:
 > copy pre-commit.sample pre-commit
 
 And that's that... the pre-commit hook will check your next commit (and most likely find errors...). You can commit despite errors using git commit --no-verify, but generally it's not a good idea...
+
+**8. SED**
+
+`8cd /path/to/your/folder`
+`sed -i 's/foo/bar/g' *`
