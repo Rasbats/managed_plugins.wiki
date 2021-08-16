@@ -91,7 +91,20 @@ github desktop make no difference. But activate on the command line:
 
 And that's that... the pre-commit hook will check your next commit (and most likely find errors...). You can commit despite errors using git commit --no-verify, but generally it's not a good idea...
 
-**8. SED**
+**8. sed**
 
 `8cd /path/to/your/folder`
 `sed -i 's/foo/bar/g' *`
+
+**9. ged**
+
+A quick way to check for unresolved Antora links after making a local build, like this (assuming the html files lives in docs/):
+
+$ grep -r  'class="page unresolved" ' docs
+
+It's fast and produces output like:
+
+docs/AlternativeWorkflow/index.html:<p><a href="#Plugin-Dependencies.adoc" class="page unresolved">A Note on Plugin Dependencies</a></p>
+docs/ocpn-dev-manual/5.3.1/pm-tp-language-nuance.html:<p><a href="#pi_installer_dev_setup.adoc" class="page unresolved">PI Manager Dev Setup</a>  FIXME: broken links</p>
+
+The html filename are the same as the .adoc file besides the extension. I mostly use git grep to dig further. The links outputted are red if browsing the site with the browser.
