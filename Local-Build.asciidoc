@@ -23,7 +23,7 @@ Place the batch files in a root directory, one which can contain OpenCPN plugin 
 
 The first batch file creates a folder _ShipDriver_pi_ clones the github repo and then builds the plugin. The tarball is made in the build directory.
 
-If you have already cloned the plugin the second batch file finds the _ShipDriver_pi_ directory and builds the plugin. If you already have the directory _ShipDriver_pi_ remove this before running the batch file.
+If you have already cloned the plugin the second batch file finds the _ShipDriver_pi_ directory and builds the plugin. If you already have the directory _ShipDriver_pi/build_ remove this before running the batch file.
 
 The batch files allow work in a directory separate from your other github repo clones. After changes to the source code the edited files can be copied to the directory that is used to push work to the github repo origin.
 
