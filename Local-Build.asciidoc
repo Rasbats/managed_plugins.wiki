@@ -15,7 +15,7 @@ regular permissions.
 
 Batch files have been found useful for modifying source code with Visual Studio 2017. 
 
-[ShipDriver.clone.bat](https://github.com/Rasbats/managed_plugins/blob/main/files/ShipDriver.clone.bat)
+https://github.com/Rasbats/managed_plugins/blob/main/files/ShipDriver.clone.bat[ShipDriver.clone.bat]
 
 ## Debian/Ubuntu
 Install build dependencies using something like:
