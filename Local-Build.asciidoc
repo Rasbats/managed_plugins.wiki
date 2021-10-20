@@ -37,8 +37,9 @@ Install build dependencies using something like:
 
           $ flatpak install --user flathub org.opencpn.OpenCPN
 
-    Occasionally, there are also OpenCPN beta releases available, usually using
-    `$ flatpak install --user https://flathub.org/beta-repo/appstream/org.opencpn.OpenCPN.flatpakref`
+  - Occasionally, there are also OpenCPN beta releases available, usually using
+    `$ flatpak install --user https://flathub.org/beta-repo/appstream/org.opencpn.OpenCPN.flatpakref`.
+    Such releases can be used in parallel with the regular, stable release.
 
   - The shipdriver flatpak plugin can now be built and installed using
 
