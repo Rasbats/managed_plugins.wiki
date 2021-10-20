@@ -13,6 +13,8 @@ invoked with administrative privileges.
 Subsequent builds should still invoke the file, but it can be done with
 regular permissions.
 
+'''
+
 **Batch files for use with Visual Studio 2017**
 
 Batch files have been found useful for modifying the source code with Visual Studio 2017:
