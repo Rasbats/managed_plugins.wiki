@@ -19,7 +19,7 @@ https://github.com/Rasbats/managed_plugins/blob/main/files/ShipDriver.clone.bat[
 
 https://github.com/Rasbats/managed_plugins/blob/main/files/ShipDriver.without.clone.bat[ShipDriver.without.clone.bat]
 
-Place the batch files in the root directory, one which contains your OpenCPN plugin clones.
+Place the batch files in a root directory, one which can contain OpenCPN plugin clones.
 
 The first creates a folder _ShipDriver_pi_, clones the github repo and then builds the plugin. The tarball is made in the build directory.
 
