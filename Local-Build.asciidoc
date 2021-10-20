@@ -25,16 +25,20 @@ Install build dependencies using something like:
 ## Flatpak
 
   - Install flatpak and flatpak-builder as described in https://flatpak.org/
+  - Install the SDK and runtime. At the time of writing version 20.08 is used. 
+    Check flatpak/org.opencpn.*.yaml for the version actually used, look for _runtime-version:_. 
+    Install the proper runtime and SDK, for example:
+
+          $ sudo flatpak install flathub org.freedesktop.Platform//20.08
+          $ sudo flatpak install flathub org.freedesktop.Sdk//20.08
+
   - Install the opencpn  flatpak package using latest official version on
     flathub:
 
-
           $ flatpak install --user flathub org.opencpn.OpenCPN
 
-    Or use the provisionary beta repo at fedorapeople.org (mirrors master):
-
-          $ flatpak install --user \
-              https://opencpn.duckdns.org/opencpn/opencpn.flatpakref
+    Occasionally, there are also OpenCPN beta releases available, usually using
+    `$ flatpak install --user https://flathub.org/beta-repo/appstream/org.opencpn.OpenCPN.flatpakref`
 
   - The shipdriver flatpak plugin can now be built and installed using
 
