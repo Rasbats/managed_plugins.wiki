@@ -108,3 +108,7 @@ docs/AlternativeWorkflow/index.html:<p><a href="#Plugin-Dependencies.adoc" class
 docs/ocpn-dev-manual/5.3.1/pm-tp-language-nuance.html:<p><a href="#pi_installer_dev_setup.adoc" class="page unresolved">PI Manager Dev Setup</a>  FIXME: broken links</p>
 
 The html filename are the same as the .adoc file besides the extension. I mostly use git grep to dig further. The links outputted are red if browsing the site with the browser.
+
+**10. Empty Commit**
+
+$ git commit --allow-empty -m "Trigger notification"
