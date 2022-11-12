@@ -146,5 +146,5 @@ $ git cherry-pick 57d5b88
 
 **12. Remove tags**
 
-'git tag -d <tag_name>'
-'git push --delete origin tagname'
+`$ git tag -d <tag_name>`
+`$ git push --delete origin tagname`
