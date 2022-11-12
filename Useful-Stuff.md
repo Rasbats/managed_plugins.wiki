@@ -143,3 +143,8 @@ $ git cherry-pick 8bddc3d
 $ git cherry-pick 57d5b88
 
 ... and push the updated v3.0 branch
+
+**12. Remove tags**
+
+'git tag -d <tag_name>'
+'git push --delete origin tagname'
